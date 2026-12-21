@@ -1,15 +1,1761 @@
 {
   "rating": "9,9",
-  "ratingCount": 253,
+  "ratingCount": 287,
   "books": [
     {
-      "id": "25891948",
-      "title": "Mensa opgave bøger",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891948/390a5753-8c13-4cd2-8593-c2c4311bf1d7",
+      "id": "27768126",
+      "title": "Svaret er ja",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27768126/5d7d98f3-19e5-48c5-916d-c5a8a0193c90",
       "location": "Silkeborg",
-      "added": "16.10.2026",
-      "dbaLink": "https://www.dba.dk/25891948"
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27768126"
+    },
+    {
+      "id": "27768125",
+      "title": "Haandbog i sommerarbejde",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27768125/433531d4-3cb8-46bf-aafe-20de7cb382c6",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27768125"
+    },
+    {
+      "id": "27768124",
+      "title": "Livsglad med Kierkegaard",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27768124/e321f45b-3cec-429c-8a0d-e31675d1ea7f",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27768124"
+    },
+    {
+      "id": "27768122",
+      "title": "Danske storsvampe - Basidiesvampe",
+      "price": 120,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27768122/1761d601-8d6c-4dbd-a1af-8e7ed7bc2fcf",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27768122"
+    },
+    {
+      "id": "27768121",
+      "title": "It's showtime",
+      "price": 200,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27768121/76c42d29-74e7-4884-8d6b-ac08114117fe",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27768121"
+    },
+    {
+      "id": "27768120",
+      "title": "Filiong gong gong - nye gamle fællesdanse",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27768120/f27e2cb9-3b34-4ed8-b8a0-bd2977da2177",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27768120"
+    },
+    {
+      "id": "27768119",
+      "title": "Havebog for begyndere",
+      "price": 35,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27768119/b5bb8169-69a4-4a5a-b0b3-a6e013fe3ad7",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27768119"
+    },
+    {
+      "id": "27767117",
+      "title": "Dance Fitness",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27767117/cf7064ea-4164-494d-9b15-fad7f73f17ec",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27767117"
+    },
+    {
+      "id": "27607762",
+      "title": "Min spirituelle vej",
+      "price": 299,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27607762/39247113-3612-4f17-8b52-7cc175d897ea",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27607762"
+    },
+    {
+      "id": "27604703",
+      "title": "Creative crafts with wool and flax",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604703/f6750eae-fb3e-41ce-b486-eb3f54a22f97",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604703"
+    },
+    {
+      "id": "27604664",
+      "title": "Quick Quilts - Patterns and Techniques",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604664/737a4ee5-1137-42cc-9077-254bb0ea0208",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604664"
+    },
+    {
+      "id": "27604492",
+      "title": "Graffiti Coloring Book 2. - Characters",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604492/e171b5f2-a6e4-447d-a199-02250c95176d",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604492"
+    },
+    {
+      "id": "27604288",
+      "title": "Nærværets kraft - og kunsten at lede sig selv",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604288/f6224e59-b470-4a06-ac9a-13f6f41c6c8b",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604288"
+    },
+    {
+      "id": "27604287",
+      "title": "Writing picture books",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604287/b9dc69ab-2146-4749-98c1-123fa34b8d30",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604287"
+    },
+    {
+      "id": "27604286",
+      "title": "Den første have",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604286/78bcd3de-f2a3-47ba-bf95-94bb92f4deb4",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604286"
+    },
+    {
+      "id": "27604285",
+      "title": "Slået af indsigt",
+      "price": 200,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604285/c3f2380f-082a-40df-b526-c696101db965",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604285"
+    },
+    {
+      "id": "27604284",
+      "title": "Børnenes gådebog",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604284/a13fa1ec-abd9-4024-8d19-4d419466a7db",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604284"
+    },
+    {
+      "id": "27604283",
+      "title": "Ricky Tims' Convergence Quilts",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604283/4dfa2ad3-e339-493f-bd49-cc6321b15b63",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604283"
+    },
+    {
+      "id": "27604281",
+      "title": "Healing",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604281/fba31414-b5b5-4bdf-97c6-029e57f758ab",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604281"
+    },
+    {
+      "id": "27604280",
+      "title": "Budbringeren",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604280/22b61cac-b202-4ec7-8854-23617b0667c1",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604280"
+    },
+    {
+      "id": "27604279",
+      "title": "Ritter - et portræt af en cykelrytter",
+      "price": 200,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604279/3bb3369a-fcf9-4d2b-a101-0c73f9055e75",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604279"
+    },
+    {
+      "id": "27604278",
+      "title": "Motorsporten - 5 udgaver - 1976-81",
+      "price": 200,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604278/40a80087-296f-48a0-8a1a-5342d9a1609f",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604278"
+    },
+    {
+      "id": "27604277",
+      "title": "Danmark på kryds og tværs 1+2",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604277/d3036d08-606f-42b9-b910-a3d3529c83b7",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27604277"
+    },
+    {
+      "id": "27604276",
+      "title": "Cars collection + Cars store billeksikon (Komplet samling)",
+      "price": 550,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604276/943578e5-1859-41c1-ac00-5a64665eced9",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27604276"
+    },
+    {
+      "id": "27604275",
+      "title": "500 stk. poker jetoner i aluminiumskuffert",
+      "price": 200,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604275/90e05b54-ad06-4197-baa8-a9da93a06caa",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27604275"
+    },
+    {
+      "id": "27604274",
+      "title": "Det 20. Århundrede - Komplet 11 bind",
+      "price": 250,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604274/444eb907-a47e-4b12-b649-338564eec37e",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27604274"
+    },
+    {
+      "id": "27604273",
+      "title": "500 stk. poker jetoner i aluminiumskuffert",
+      "price": 200,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604273/c7c44817-0b81-4b20-a356-d3c436442af1",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27604273"
+    },
+    {
+      "id": "27604271",
+      "title": "Hvad rimer på smerte?",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604271/77f9fbe0-ee0a-4f28-83f2-21edee56c5fd",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27604271"
+    },
+    {
+      "id": "27604269",
+      "title": "Dansk jul - nodehæfte",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604269/cf815225-0249-4500-a6ec-f02d206cda63",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27604269"
+    },
+    {
+      "id": "27604267",
+      "title": "Færøske sluppfiskere",
+      "price": 65,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27604267/ebb6f4c9-6280-46a2-9be7-cd4df766eec3",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/27604267"
+    },
+    {
+      "id": "27543367",
+      "title": "Indianere",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543367/4c24a137-22e4-48d8-874f-f5ce08b88e45",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543367"
+    },
+    {
+      "id": "27543366",
+      "title": "Store opdagelsesrejsende",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543366/85bac201-9e9a-4b3b-86c7-f8fd5d8fc713",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543366"
+    },
+    {
+      "id": "27543365",
+      "title": "Cowboys",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543365/fc5d1ee1-ee9a-432f-a4d6-d92fda82f2d9",
+      "location": "Silkeborg",
+      "added": "11.12.2026",
+      "dbaLink": "https://www.dba.dk/27543365"
+    },
+    {
+      "id": "27543364",
+      "title": "Sclerosehospitalerne 60 år - 2019 • 2020",
+      "price": 299,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543364/c3e6c5ee-0293-406e-8a1c-92e973c8e80b",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543364"
+    },
+    {
+      "id": "27543363",
+      "title": "Coaching og kunsten at leve",
+      "price": 65,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543363/d3eda138-48ff-4b64-8d78-7efbbba69a12",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543363"
+    },
+    {
+      "id": "27543362",
+      "title": "Lær at tegne manga + lær at tegne mere manga",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543362/baf97d7a-46cc-4109-88eb-a9ee791b8fd0",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543362"
+    },
+    {
+      "id": "27543361",
+      "title": "Lær at tegne manga - Mænd og drenge + Skurke og helte",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543361/ed045456-d517-429c-9dd8-1688e85e5027",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543361"
+    },
+    {
+      "id": "27543360",
+      "title": "Kana de manga - Japansk for begyndere",
+      "price": 299,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543360/225253dc-71a2-4577-9c2b-10cc534c8194",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543360"
+    },
+    {
+      "id": "27543358",
+      "title": "100 seværdigheder + 100 fantastiske byer",
+      "price": 65,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543358/8ee4efae-5fc1-40d7-a90b-ae3e9fa8074b",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543358"
+    },
+    {
+      "id": "27543357",
+      "title": "Frank Sinatra - His way",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543357/e0cce0a2-2840-40d9-aacf-46b9c594265a",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543357"
+    },
+    {
+      "id": "27543355",
+      "title": "M. C. Escher - The Graphic Work",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543355/c50b47ad-3d45-4ec2-bc92-6a3d42166889",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543355"
+    },
+    {
+      "id": "27543354",
+      "title": "Traditional American Cooking",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543354/28a184a3-b6cd-4d4b-ba59-6b8843b8f222",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543354"
+    },
+    {
+      "id": "27543351",
+      "title": "Chococo - chokoladekogebog",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543351/d5299b88-4895-4728-850e-e18beafb8edf",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543351"
+    },
+    {
+      "id": "27543350",
+      "title": "Love your leftovers",
+      "price": 120,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543350/1700c5ed-c736-4225-b060-43a0c4b4c363",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543350"
+    },
+    {
+      "id": "27543348",
+      "title": "Dyr det spis det",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543348/541e2c65-b7c9-42b2-93c7-e140b0d7a967",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543348"
+    },
+    {
+      "id": "27543346",
+      "title": "Homo Metropolis",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543346/f9d857b5-2c40-4ad4-a98f-93ee9139e50b",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543346"
+    },
+    {
+      "id": "27543345",
+      "title": "Heldige kartofler",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27543345/24cb5c9c-10e5-483c-bb19-619504fd0bc1",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/27543345"
+    },
+    {
+      "id": "27275651",
+      "title": "Stærk, let og mæt + Ligevægt",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275651/4bb3f4cf-605c-41d2-a5d9-3f276e3e4370",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27275651"
+    },
+    {
+      "id": "27275649",
+      "title": "Et år i naturen",
+      "price": 299,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275649/15f3abfa-4168-4413-ace6-62bd4f3e8f0e",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27275649"
+    },
+    {
+      "id": "27275648",
+      "title": "Forunderlig mad",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275648/389f5a4e-17e7-4cf1-bd59-bd4fd76857d6",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27275648"
+    },
+    {
+      "id": "27275647",
+      "title": "Korssting nu",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275647/fe8f3619-e8a8-4af1-8ab5-9bca37ac499b",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27275647"
+    },
+    {
+      "id": "27275644",
+      "title": "Airfryer kogebogen",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275644/93f1bd15-96d7-482f-9033-189db27cd087",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27275644"
+    },
+    {
+      "id": "27275643",
+      "title": "Himmerlandsbanerne 1893-1993",
+      "price": 85,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275643/ef921a3c-a9c0-4c0d-ac59-e98e51cc547d",
+      "location": "Silkeborg",
+      "added": "2.12.2026",
+      "dbaLink": "https://www.dba.dk/27275643"
+    },
+    {
+      "id": "27275642",
+      "title": "Mit liv i geologiens verden",
+      "price": 125,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275642/0c588420-e259-4c8a-bd1f-ab60afa93f84",
+      "location": "Silkeborg",
+      "added": "2.12.2026",
+      "dbaLink": "https://www.dba.dk/27275642"
+    },
+    {
+      "id": "27275638",
+      "title": "Woodturning",
+      "price": 75,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275638/a40b3930-bfba-47c4-9a3c-49d1b22b10c2",
+      "location": "Silkeborg",
+      "added": "11.12.2026",
+      "dbaLink": "https://www.dba.dk/27275638"
+    },
+    {
+      "id": "27275636",
+      "title": "Sønderjyder i krig - en europæisk historie",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275636/034b57e6-96cb-496e-bf72-30cf94eae754",
+      "location": "Silkeborg",
+      "added": "11.12.2026",
+      "dbaLink": "https://www.dba.dk/27275636"
+    },
+    {
+      "id": "27275635",
+      "title": "Land - Danmark i malerier, musik, lyrik og levende billeder",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275635/296c59d2-afa2-43fb-bc6d-d557137f5bee",
+      "location": "Silkeborg",
+      "added": "11.12.2026",
+      "dbaLink": "https://www.dba.dk/27275635"
+    },
+    {
+      "id": "27275631",
+      "title": "Historiens store vovehalse",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27275631/9d71d1a6-05a6-4cbb-bec1-a51d14e977b8",
+      "location": "Silkeborg",
+      "added": "11.12.2026",
+      "dbaLink": "https://www.dba.dk/27275631"
+    },
+    {
+      "id": "27274514",
+      "title": "Haandbog for jægere - 2 bind",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274514/1d6dc0c6-b181-46ee-bcda-a903e2b331a7",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274514"
+    },
+    {
+      "id": "27274513",
+      "title": "Outlander",
+      "price": 400,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274513/de597d6b-999e-40e2-a25a-4b2861e874c8",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274513"
+    },
+    {
+      "id": "27274512",
+      "title": "Sans for det søde",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274512/c56eeaf3-a50b-43cc-b8d6-22173de5bbe2",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274512"
+    },
+    {
+      "id": "27274511",
+      "title": "Et med Gud - i et liv som aldrig ender",
+      "price": 35,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274511/2f67649e-f8f7-4a84-b79b-3cf42e4a69fc",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274511"
+    },
+    {
+      "id": "27274510",
+      "title": "Blomsterbergs Lækkerier",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274510/b50300d6-5e49-4f85-a9f9-eb0e182cf4cc",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274510"
+    },
+    {
+      "id": "27274508",
+      "title": "En historie fra Klitterne",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274508/50f883a7-5bf2-4cc5-8a70-98de2ddae2a7",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274508"
+    },
+    {
+      "id": "27274505",
+      "title": "IKEBANA - THE ART OF JAPANESE FLOWER ARRANGING",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274505/1894bf9b-d7a7-48bd-83e5-99e8fd540423",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274505"
+    },
+    {
+      "id": "27274504",
+      "title": "Flyvningens historie - Luftkamp",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274504/bb552ee5-4aa7-4b43-af55-9422d19eb0ef",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274504"
+    },
+    {
+      "id": "27274503",
+      "title": "Udekøkken",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274503/86e83332-8b56-474d-b9e1-22b8931824fd",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274503"
+    },
+    {
+      "id": "27274502",
+      "title": "Den store nodesamling: Klaver - Klassikerne fra A til Z",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274502/a959bbba-db8c-486e-9beb-57437e7e6f88",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274502"
+    },
+    {
+      "id": "27274499",
+      "title": "Asger Jorn - Som vi husker ham",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274499/7b346e61-6bf1-46e1-91e3-28ec44df1c9f",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274499"
+    },
+    {
+      "id": "27274497",
+      "title": "Asger Jorn - Årene 1953-73",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274497/8daa1c5d-28ee-4625-9a73-addf0a4a6167",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274497"
+    },
+    {
+      "id": "27274495",
+      "title": "Erindringer om Asger Jorn",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27274495/2233c4aa-7265-40e9-a46b-14da166bd064",
+      "location": "Silkeborg",
+      "added": "1.12.2026",
+      "dbaLink": "https://www.dba.dk/27274495"
+    },
+    {
+      "id": "27225183",
+      "title": "Livet er en gave",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225183/97b592db-8c50-4a6a-901e-995a6d3f9bdc",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27225183"
+    },
+    {
+      "id": "27225182",
+      "title": "Sund stress og glade sjæle",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225182/7d7ad7e5-e2e3-409a-ba83-e9daaf32288f",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27225182"
+    },
+    {
+      "id": "27225181",
+      "title": "Medfølelse og mindfulness",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225181/fd5a00f1-3902-4cbf-904f-ff0ed2fd837c",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27225181"
+    },
+    {
+      "id": "27225180",
+      "title": "Den usynlige virkelighed",
+      "price": 125,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225180/3228bee2-7319-4172-990a-730a3afa289b",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27225180"
+    },
+    {
+      "id": "27225179",
+      "title": "Reiki - principper og funktion",
+      "price": 160,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225179/9eede7a0-ddab-4d9e-b903-268c1a6e8761",
+      "location": "Silkeborg",
+      "added": "30.11.2026",
+      "dbaLink": "https://www.dba.dk/27225179"
+    },
+    {
+      "id": "27225178",
+      "title": "Det magiske rum",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225178/54d4a85d-6af3-4b3a-b9da-8e4f05cf59fa",
+      "location": "Silkeborg",
+      "added": "30.11.2026",
+      "dbaLink": "https://www.dba.dk/27225178"
+    },
+    {
+      "id": "27225176",
+      "title": "Indbydelsen",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225176/86667a83-0470-4cfa-b16a-48db96073fea",
+      "location": "Silkeborg",
+      "added": "30.11.2026",
+      "dbaLink": "https://www.dba.dk/27225176"
+    },
+    {
+      "id": "27225175",
+      "title": "Syvstjernen",
+      "price": 55,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225175/bd8d5894-32eb-4ef9-a19a-257cc3d24696",
+      "location": "Silkeborg",
+      "added": "30.11.2026",
+      "dbaLink": "https://www.dba.dk/27225175"
+    },
+    {
+      "id": "27225174",
+      "title": "Forny sit liv på 8 uger",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225174/9f55c5b8-170c-4ddc-b9d2-9d15f3c02089",
+      "location": "Silkeborg",
+      "added": "30.11.2026",
+      "dbaLink": "https://www.dba.dk/27225174"
+    },
+    {
+      "id": "27225173",
+      "title": "Mirakler i hverdagen for Mars & Venus",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225173/2185c07c-3637-4620-bb72-3c0dd5b301f2",
+      "location": "Silkeborg",
+      "added": "30.11.2026",
+      "dbaLink": "https://www.dba.dk/27225173"
+    },
+    {
+      "id": "27225171",
+      "title": "Nærvær",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225171/9cc643a7-5369-4645-9221-df0f70a0cd25",
+      "location": "Silkeborg",
+      "added": "30.11.2026",
+      "dbaLink": "https://www.dba.dk/27225171"
+    },
+    {
+      "id": "27225169",
+      "title": "Hvad øjet ikke ser",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27225169/6d55391d-b9c0-4ebe-89ab-26d920da2325",
+      "location": "Silkeborg",
+      "added": "30.11.2026",
+      "dbaLink": "https://www.dba.dk/27225169"
+    },
+    {
+      "id": "27185037",
+      "title": "Spirituelle løsninger",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185037/1e6ff177-2025-47e8-bec6-dae464750d55",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27185037"
+    },
+    {
+      "id": "27185035",
+      "title": "Ædelsten - Healing og selvudvikling",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185035/1404e76f-dcf4-4b28-b2e5-68b6f2be71d0",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27185035"
+    },
+    {
+      "id": "27185034",
+      "title": "Velsign dit liv",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185034/85ddd729-f447-41b0-b9ff-cb7874b38253",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27185034"
+    },
+    {
+      "id": "27185033",
+      "title": "Mystik, mirakler og videnskab",
+      "price": 70,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185033/ded5e56f-5aa2-4ffd-baa8-f7224ab5b51a",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27185033"
+    },
+    {
+      "id": "27185032",
+      "title": "Undskyld, dit liv venter på dig",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185032/ae28f4a3-44d3-4842-a7df-4176d3ca4947",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27185032"
+    },
+    {
+      "id": "27185031",
+      "title": "Den medicinske seers kostguide",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185031/1d026164-e523-46b7-9ba3-3787b4274f2e",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27185031"
+    },
+    {
+      "id": "27185030",
+      "title": "Ryd op i dit liv",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185030/2b5afa21-4e88-4a94-9b21-c12092906265",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27185030"
+    },
+    {
+      "id": "27185029",
+      "title": "Loven om tiltrækning - i det virkelige liv",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185029/bd82fab7-e6eb-413c-bd9e-8f3b3a0010da",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27185029"
+    },
+    {
+      "id": "27185027",
+      "title": "Den samme sjæl i mange kroppe",
+      "price": 44,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185027/ad3846be-3e6b-4bf2-84ee-22f979be6abc",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27185027"
+    },
+    {
+      "id": "27185026",
+      "title": "21 små ritualer til at forandre dit liv",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185026/d139bf4c-f4a6-4cfe-97c2-d45173354307",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27185026"
+    },
+    {
+      "id": "27185025",
+      "title": "Nøglen til det alternative",
+      "price": 33,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185025/54b8aa53-a9f4-4455-a7b6-471c3f538c68",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27185025"
+    },
+    {
+      "id": "27185024",
+      "title": "Lyt til dig selv",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185024/76e46523-dc85-4eaa-a996-c5c5dccfc9c3",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27185024"
+    },
+    {
+      "id": "27185022",
+      "title": "Social intelligens",
+      "price": 45,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185022/9587da26-1811-47b3-862d-c0f692dceb79",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27185022"
+    },
+    {
+      "id": "27185019",
+      "title": "Gud er",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27185019/51767130-ed00-4ed9-b30b-36434bf36fef",
+      "location": "Silkeborg",
+      "added": "29.11.2026",
+      "dbaLink": "https://www.dba.dk/27185019"
+    },
+    {
+      "id": "27040338",
+      "title": "Knæk koden til glutenfrit brød",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040338/810eae49-0e64-4d41-8200-15820805d690",
+      "location": "Silkeborg",
+      "added": "23.11.2026",
+      "dbaLink": "https://www.dba.dk/27040338"
+    },
+    {
+      "id": "27040337",
+      "title": "Pixi bager grønne kager",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040337/ddebc6e8-b410-4b88-9892-d55e74e94fa7",
+      "location": "Silkeborg",
+      "added": "23.11.2026",
+      "dbaLink": "https://www.dba.dk/27040337"
+    },
+    {
+      "id": "27040336",
+      "title": "Min bedstefars historie",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040336/c3fcbcd2-c873-42ca-967c-7c8868332b26",
+      "location": "Silkeborg",
+      "added": "23.11.2026",
+      "dbaLink": "https://www.dba.dk/27040336"
+    },
+    {
+      "id": "27040335",
+      "title": "Psykologisk pædagogisk ordbog",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040335/14c34b5a-b264-4ccc-a317-20413f58c457",
+      "location": "Silkeborg",
+      "added": "23.11.2026",
+      "dbaLink": "https://www.dba.dk/27040335"
+    },
+    {
+      "id": "27040334",
+      "title": "Lille mirakel",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040334/7a7f779b-3130-4d7b-beb8-6d222a4f5b4a",
+      "location": "Silkeborg",
+      "added": "23.11.2026",
+      "dbaLink": "https://www.dba.dk/27040334"
+    },
+    {
+      "id": "27040333",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040333/e2a8ed33-e10a-4209-b552-35a7b8ddb4f1",
+      "location": "Silkeborg",
+      "added": "24.11.2026",
+      "dbaLink": "https://www.dba.dk/27040333"
+    },
+    {
+      "id": "27040332",
+      "title": "Livets Mandala",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040332/d9109999-c1ca-49aa-b95d-fc331f172443",
+      "location": "Silkeborg",
+      "added": "26.11.2026",
+      "dbaLink": "https://www.dba.dk/27040332"
+    },
+    {
+      "id": "27040330",
+      "title": "Destruktive følelser",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040330/17487cb2-1d37-4928-bc95-790ea2284161",
+      "location": "Silkeborg",
+      "added": "26.11.2026",
+      "dbaLink": "https://www.dba.dk/27040330"
+    },
+    {
+      "id": "27040329",
+      "title": "Zoneterapi og akupressur",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040329/e717e89a-aa61-4bad-afae-22470a699cd6",
+      "location": "Silkeborg",
+      "added": "26.11.2026",
+      "dbaLink": "https://www.dba.dk/27040329"
+    },
+    {
+      "id": "27040328",
+      "title": "Chi-energi",
+      "price": 33,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040328/e3d89f45-5cc4-40a4-a27b-260113e6e1bb",
+      "location": "Silkeborg",
+      "added": "26.11.2026",
+      "dbaLink": "https://www.dba.dk/27040328"
+    },
+    {
+      "id": "27040327",
+      "title": "Hedemanden og Diggrevens børn",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040327/86bcf9ff-ec8e-4f03-a1f6-14cf164619d8",
+      "location": "Silkeborg",
+      "added": "26.11.2026",
+      "dbaLink": "https://www.dba.dk/27040327"
+    },
+    {
+      "id": "27040326",
+      "title": "Breve til Vanessa",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040326/442b2685-261d-491c-b6f9-7b29e712b129",
+      "location": "Silkeborg",
+      "added": "27.11.2026",
+      "dbaLink": "https://www.dba.dk/27040326"
+    },
+    {
+      "id": "27040322",
+      "title": "Udvalgte skrifter af H. P. Holst",
+      "price": 35,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/27040322/1b311776-e728-4137-a539-dddb48aebae9",
+      "location": "Silkeborg",
+      "added": "28.11.2026",
+      "dbaLink": "https://www.dba.dk/27040322"
+    },
+    {
+      "id": "26818212",
+      "title": "Italia amore - Mad fra det italienske køkken",
+      "price": 299,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26818212/cd1b5377-c05a-4a1b-9cf0-37de5b88147a",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26818212"
+    },
+    {
+      "id": "26817007",
+      "title": "Hvad fejler hunden?",
+      "price": 10,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26817007/6ff9a815-5fc3-4c61-a94d-b3885d742e8f",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26817007"
+    },
+    {
+      "id": "26817006",
+      "title": "Det ægte spanske køkken",
+      "price": 299,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26817006/f29ab23b-67ef-4aae-9e95-8a1b4c575072",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26817006"
+    },
+    {
+      "id": "26817005",
+      "title": "Vandskel 1 + 2",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26817005/8565b217-3aee-4077-a851-6220b2f54a32",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26817005"
+    },
+    {
+      "id": "26817004",
+      "title": "Vælg fra - og bliv bedre til at vælge det rigtige til",
+      "price": 75,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26817004/35c39ed7-ad92-4458-8270-ec10253bee2a",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26817004"
+    },
+    {
+      "id": "26817003",
+      "title": "Den grafiske genbank",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26817003/79e04648-199b-4051-92ad-1eee94d3bdb0",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26817003"
+    },
+    {
+      "id": "26817002",
+      "title": "Egon Fischer - Plukninger II",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26817002/66eb244d-00d5-4f87-b48a-ceaf553d57fd",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26817002"
+    },
+    {
+      "id": "26817001",
+      "title": "Tove Anderberg - Favntag",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26817001/b6806ba9-8c06-46cd-857e-e2f2793df8c5",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26817001"
+    },
+    {
+      "id": "26816998",
+      "title": "Da kvinden blev borger",
+      "price": 65,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26816998/11dfd7a5-5699-45f8-a95f-3ec827f7a339",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26816998"
+    },
+    {
+      "id": "26816997",
+      "title": "Ost på bordet",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26816997/a9e61e59-3ad2-49d0-aa67-5028e2f46f1c",
+      "location": "Silkeborg",
+      "added": "22.11.2026",
+      "dbaLink": "https://www.dba.dk/26816997"
+    },
+    {
+      "id": "26816996",
+      "title": "Naturlig overgangsalder",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26816996/519ed55b-375d-46a0-8d00-dc5ffa6a938e",
+      "location": "Silkeborg",
+      "added": "22.11.2026",
+      "dbaLink": "https://www.dba.dk/26816996"
+    },
+    {
+      "id": "26816995",
+      "title": "Englebogen - For voksne og børn",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26816995/2c4c218b-063d-40a2-8e91-10cb57d87063",
+      "location": "Silkeborg",
+      "added": "22.11.2026",
+      "dbaLink": "https://www.dba.dk/26816995"
+    },
+    {
+      "id": "26816993",
+      "title": "Fisk & Skaldyr",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26816993/628f575b-d7d0-40e2-ad16-f5b0cb005e72",
+      "location": "Silkeborg",
+      "added": "23.11.2026",
+      "dbaLink": "https://www.dba.dk/26816993"
+    },
+    {
+      "id": "26812262",
+      "title": "Spinnefiskeri",
+      "price": 175,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812262/bad833c2-e5b9-472c-bebf-d4251f8e72bc",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812262"
+    },
+    {
+      "id": "26812261",
+      "title": "Fluefiskeri",
+      "price": 45,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812261/0396e992-dd00-491d-9a01-727e62077e92",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812261"
+    },
+    {
+      "id": "26812260",
+      "title": "Håndbog i småbådsfiskeri",
+      "price": 85,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812260/6f57fa87-1d2c-49cc-9a44-5ec8d28fe871",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812260"
+    },
+    {
+      "id": "26812259",
+      "title": "Lær at ride med Tina Lund",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812259/d965c2d7-fedf-43db-af80-3b62e87c917f",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812259"
+    },
+    {
+      "id": "26812258",
+      "title": "Knipling 2",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812258/c16666f8-e769-4981-915c-90e426989394",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812258"
+    },
+    {
+      "id": "26812257",
+      "title": "Simple Living - sådan gør du",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812257/9730e017-61e7-4883-9244-a13885fd1563",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812257"
+    },
+    {
+      "id": "26812254",
+      "title": "Kom stærk ud af din angst",
+      "price": 10,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812254/078b0457-a0bc-4201-a053-f7aaaf2d136a",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812254"
+    },
+    {
+      "id": "26812253",
+      "title": "Vær god ved dig selv",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812253/370d560c-5f17-4f74-b4bc-91e82ecf29b5",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812253"
+    },
+    {
+      "id": "26812252",
+      "title": "Kast lys over skyggen",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812252/1db02088-f573-4020-99ee-aeb098542071",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812252"
+    },
+    {
+      "id": "26812248",
+      "title": "Lev mere tænk mindre",
+      "price": 90,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812248/7483dacc-2f4e-466e-96c6-1e767a994193",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26812248"
+    },
+    {
+      "id": "26812247",
+      "title": "Skønne Cupcakes",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812247/8d046ca4-93ae-4932-be18-b2ce3f19c4aa",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26812247"
+    },
+    {
+      "id": "26812243",
+      "title": "Flydende magi til børn",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26812243/4f422f9b-0a4f-40ae-aa98-ddcfbf21f8e9",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/26812243"
+    },
+    {
+      "id": "26553662",
+      "title": "Hvad tænker dit barn?",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553662/10520f46-7d6a-48b0-af00-b6d5d38c801f",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26553662"
+    },
+    {
+      "id": "26553661",
+      "title": "Gyldendals leksikon om nordisk mytologi",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553661/c9b7cc39-b53c-4ec5-b4c1-c82c33f209e2",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26553661"
+    },
+    {
+      "id": "26553660",
+      "title": "H. C. Andersens eventyrlige Nordjylland",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553660/7edba857-bf04-4c5f-bfa0-303fcb072a85",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26553660"
+    },
+    {
+      "id": "26553658",
+      "title": "Folkehøjskolens melodibog",
+      "price": 58,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553658/2a3be122-8406-4a4c-ad78-7a8ac3fcda87",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26553658"
+    },
+    {
+      "id": "26553657",
+      "title": "Akvarie håndbogen",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553657/7200405d-f842-427f-a3a6-b6cc9e712a3d",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26553657"
+    },
+    {
+      "id": "26553656",
+      "title": "Giv dagen dit lys",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553656/b8c614af-fd89-4acb-ad50-5c3e144d5fb2",
+      "location": "Silkeborg",
+      "added": "8.11.2026",
+      "dbaLink": "https://www.dba.dk/26553656"
+    },
+    {
+      "id": "26553654",
+      "title": "Melodisamling Hjemlandstoner",
+      "price": 90,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553654/baf4dd01-6409-4872-a496-1d5e6a473719",
+      "location": "Silkeborg",
+      "added": "8.11.2026",
+      "dbaLink": "https://www.dba.dk/26553654"
+    },
+    {
+      "id": "26553652",
+      "title": "Køkkenhaven",
+      "price": 35,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553652/daac418e-ac1e-4cfb-85cc-6a43515c3c59",
+      "location": "Silkeborg",
+      "added": "8.11.2026",
+      "dbaLink": "https://www.dba.dk/26553652"
+    },
+    {
+      "id": "26553651",
+      "title": "Min krukkehave",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553651/12f443f8-9034-4810-b336-c8a0b52a5412",
+      "location": "Silkeborg",
+      "added": "8.11.2026",
+      "dbaLink": "https://www.dba.dk/26553651"
+    },
+    {
+      "id": "26553648",
+      "title": "Godt i gang - Fluebinding",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553648/24a6989a-5f94-4de2-8b58-69ab2ba650dd",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26553648"
+    },
+    {
+      "id": "26553647",
+      "title": "Fluer til havørred, laks og andre saltvandsfisk",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553647/6848fc12-17df-4b1d-a27c-53a13ebd2415",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26553647"
+    },
+    {
+      "id": "26553646",
+      "title": "Saltwater flies",
+      "price": 75,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553646/9d77ee42-8808-40a0-a47f-f1248a5206c7",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26553646"
+    },
+    {
+      "id": "26553644",
+      "title": "Glade lakse dage ved Bjerkreimselven",
+      "price": 200,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553644/a3cc5a33-bad3-484d-ad4b-29b606ebc65e",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26553644"
+    },
+    {
+      "id": "26553641",
+      "title": "Laks i Gudenåen",
+      "price": 65,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26553641/66a58fb0-8c24-4aae-8d85-c93bb51bc2e4",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/26553641"
+    },
+    {
+      "id": "26395536",
+      "title": "Dyr din egen mad",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395536/6722ee21-d803-4d34-8511-797669746b19",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395536"
+    },
+    {
+      "id": "26395535",
+      "title": "Krukker i haven",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395535/9888024a-2ba2-4501-9e22-338c4aada793",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395535"
+    },
+    {
+      "id": "26395534",
+      "title": "Ny i haven",
+      "price": 45,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395534/9a903df2-741f-4f33-84f2-c1dcc3dcb7cc",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395534"
+    },
+    {
+      "id": "26395533",
+      "title": "Aschehougs bog om den praktiske køkkenhave",
+      "price": 45,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395533/af890da2-59a7-4faa-bccc-214f4d392a96",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395533"
+    },
+    {
+      "id": "26395532",
+      "title": "Legende let - sådan vil børn elske at lære",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395532/9d5a48cd-f58e-4806-87fc-9d07d7ba86a5",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395532"
+    },
+    {
+      "id": "26395531",
+      "title": "Min konfirmationsbog - om kristendommen og Bibelens fortællinger",
+      "price": 75,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395531/452a4a11-550f-4ad4-8c96-06422f497803",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395531"
+    },
+    {
+      "id": "26395527",
+      "title": "Supernemt airfryer",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395527/8049c23e-687e-48ef-8afc-0bfa95c75c41",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395527"
+    },
+    {
+      "id": "26395526",
+      "title": "Fluebinding 2, 3 og 4",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395526/d73d4dcb-3a68-4975-91ce-91517b56aa96",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395526"
+    },
+    {
+      "id": "26395524",
+      "title": "Håndbog i akvarelteknikker",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395524/f0b6fcad-062a-4df2-9250-37507254ba8f",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395524"
+    },
+    {
+      "id": "26395523",
+      "title": "Sprog i samspil",
+      "price": 500,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395523/c234bf6e-657a-415c-80d4-769fe56bf88a",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395523"
+    },
+    {
+      "id": "26395522",
+      "title": "Tusind veje til kærlighed",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395522/7c6bf540-6d72-48d5-b4c6-efeb061fee35",
+      "location": "Silkeborg",
+      "added": "2.11.2026",
+      "dbaLink": "https://www.dba.dk/26395522"
+    },
+    {
+      "id": "26395520",
+      "title": "Vildtbiologen fortæller - løst og fast om dyr og mennesker",
+      "price": 10,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395520/1e222519-af08-4403-8c51-9147cabb38b3",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26395520"
+    },
+    {
+      "id": "26395519",
+      "title": "Kronvildt",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395519/0c057fbe-2f56-4660-a986-30db29633190",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26395519"
+    },
+    {
+      "id": "26395516",
+      "title": "Lademanns Leksikon 1 + 2",
+      "price": 250,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395516/3f076550-67a6-4e67-bbd4-fa4b70b17a50",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26395516"
+    },
+    {
+      "id": "26395512",
+      "title": "Low Fodmap Diet",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26395512/d90b6fa2-3262-4839-88ab-0eff46437360",
+      "location": "Silkeborg",
+      "added": "7.11.2026",
+      "dbaLink": "https://www.dba.dk/26395512"
+    },
+    {
+      "id": "26219001",
+      "title": "Råvildt og råvildtjagt",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26219001/803295de-2e10-486e-a5d7-272a669476ca",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26219001"
+    },
+    {
+      "id": "26218998",
+      "title": "Dyrenes Verden 10 Bind",
+      "price": 250,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26218998/c3c85d9f-03f7-4685-8ab1-fe11176ccc15",
+      "location": "Silkeborg",
+      "added": "28.10.2026",
+      "dbaLink": "https://www.dba.dk/26218998"
+    },
+    {
+      "id": "26217736",
+      "title": "Den Japanske Have - Ide og i inspiration",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217736/bc2c7c28-e85a-4b57-8c95-1a74ad889e49",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217736"
+    },
+    {
+      "id": "26217735",
+      "title": "Materialelære",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217735/771a6b98-b539-4c3f-aec3-14f6e77d9a69",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217735"
+    },
+    {
+      "id": "26217734",
+      "title": "Opel Astra - Haynes Gör-det-själv handbok",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217734/720a5599-6d1d-4fef-adeb-b869dac2e8fb",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217734"
+    },
+    {
+      "id": "26217733",
+      "title": "Autobogen 5",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217733/809cea81-00d7-4b69-bde7-10a2584f5222",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217733"
+    },
+    {
+      "id": "26217732",
+      "title": "Jægeren, stranden og prammen",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217732/c6427285-3159-424b-874a-6509c9bb90bd",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217732"
+    },
+    {
+      "id": "26217731",
+      "title": "Jagthunde - jagt- og markprøvetræning",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217731/c4a98d87-1706-4e98-a240-2922856686bc",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217731"
+    },
+    {
+      "id": "26217730",
+      "title": "Politikens store handyman",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217730/62608768-2990-4820-b376-05053b3701f7",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217730"
+    },
+    {
+      "id": "26217729",
+      "title": "Strandjagt",
+      "price": 80,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217729/6f2df9b8-ada0-4eca-bd0e-406e5ba00061",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217729"
+    },
+    {
+      "id": "26217728",
+      "title": "Råvildt",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217728/040b1f3b-186c-40fb-a42f-b204d257bcaa",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217728"
+    },
+    {
+      "id": "26217725",
+      "title": "Jagt & Jægere",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217725/25cfa9d9-ce0d-45a1-bf24-c0d52c462513",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26217725"
+    },
+    {
+      "id": "26217723",
+      "title": "Triumph-Adler Gabriele Cyclo elektronisk skrivemaskine",
+      "price": 850,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217723/4b5cecbb-b94e-4c82-8265-a0f73f71bd23",
+      "location": "Silkeborg",
+      "added": "31.10.2026",
+      "dbaLink": "https://www.dba.dk/26217723"
+    },
+    {
+      "id": "26217722",
+      "title": "Tyd dine drømme",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217722/e10ad306-a89e-4855-9183-f383ff0634b8",
+      "location": "Silkeborg",
+      "added": "31.10.2026",
+      "dbaLink": "https://www.dba.dk/26217722"
+    },
+    {
+      "id": "26217720",
+      "title": "Magi - Fra shamanisme til tekno-magi",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217720/1160c354-6f7f-4dd7-abfe-37d36a04201c",
+      "location": "Silkeborg",
+      "added": "31.10.2026",
+      "dbaLink": "https://www.dba.dk/26217720"
+    },
+    {
+      "id": "26217718",
+      "title": "Streg form og farve",
+      "price": 10,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217718/8885c978-3a67-4608-b0ff-cf88874dfadd",
+      "location": "Silkeborg",
+      "added": "31.10.2026",
+      "dbaLink": "https://www.dba.dk/26217718"
+    },
+    {
+      "id": "26217716",
+      "title": "Fra gamle bakkehus til grønne skoler",
+      "price": 299,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217716/007a4bcc-4704-4050-8f3b-108e6e1cbdd5",
+      "location": "Silkeborg",
+      "added": "31.10.2026",
+      "dbaLink": "https://www.dba.dk/26217716"
+    },
+    {
+      "id": "26217714",
+      "title": "Forstå dig selv og realiser dine muligheder",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26217714/7f0d60eb-9150-49a0-a0fe-c59c3f6e72b9",
+      "location": "Silkeborg",
+      "added": "31.10.2026",
+      "dbaLink": "https://www.dba.dk/26217714"
+    },
+    {
+      "id": "26216045",
+      "title": "VW Golf & Jetta - Owners Workshop Manual",
+      "price": 75,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216045/b99ab9bb-d0f7-4285-9b10-6c688b55e0db",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216045"
+    },
+    {
+      "id": "26216044",
+      "title": "John Lennon - We all shine on",
+      "price": 1000,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216044/b3816352-fa6d-48fc-950d-5f26ad19e478",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216044"
+    },
+    {
+      "id": "26216043",
+      "title": "VW Golf & Vento - Haynes Service and Repair Manual",
+      "price": 75,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216043/a08c7f20-ab0c-42be-ae1b-f6855ed70394",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216043"
+    },
+    {
+      "id": "26216042",
+      "title": "Kost og træning - 3 måneders udateret kalender",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216042/734e6429-c9f4-4e8c-9585-d8aa92e5bb93",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216042"
+    },
+    {
+      "id": "26216041",
+      "title": "Ad omveje og biveje i Danmark",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216041/89ba1b55-8018-4ca8-a8e9-4848b8155f7a",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216041"
+    },
+    {
+      "id": "26216040",
+      "title": "Ocean Liners of the 20th Century",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216040/9840c8e3-b012-4117-bd97-8f04c27cc41c",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216040"
+    },
+    {
+      "id": "26216039",
+      "title": "Den store Harley-Davidson-bog",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216039/12897288-885a-4999-b03b-64366347fb22",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216039"
+    },
+    {
+      "id": "26216037",
+      "title": "Motorcycle Classics",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216037/46c9fd45-f6ad-4065-a129-7c79a7d13017",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216037"
+    },
+    {
+      "id": "26216036",
+      "title": "500 Motorcykler",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216036/ced37310-a8bf-40b2-a8c5-77a8d11542c0",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216036"
+    },
+    {
+      "id": "26216035",
+      "title": "Sig hvad du mener - Håndbog i assertions-træning",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216035/db33b3a6-78fe-4a43-a378-e11ab5977ce2",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216035"
+    },
+    {
+      "id": "26216034",
+      "title": "Livsenergi og energi",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216034/9c695932-4f82-4ab7-a587-111b8124d7a3",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216034"
+    },
+    {
+      "id": "26216032",
+      "title": "Du har kun tre sekunder - kunsten at gøre et godt indtryk",
+      "price": 20,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26216032/af803f3e-5fde-47ee-b368-e36432dd8708",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/26216032"
+    },
+    {
+      "id": "26177341",
+      "title": "Vishy Anand\n- My Best Games of Chess",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/26177341/ed05ed09-54ac-4af3-ab41-60bddc6f153b",
+      "location": "Silkeborg",
+      "added": "25.10.2026",
+      "dbaLink": "https://www.dba.dk/26177341"
     },
     {
       "id": "25891866",
@@ -57,6 +1803,60 @@
       "dbaLink": "https://www.dba.dk/25891862"
     },
     {
+      "id": "25891859",
+      "title": "Et ordentligt brød",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891859/8154810b-36c7-44ae-92e0-6791dc882a05",
+      "location": "Silkeborg",
+      "added": "18.10.2026",
+      "dbaLink": "https://www.dba.dk/25891859"
+    },
+    {
+      "id": "25891858",
+      "title": "Isabellas store bog om køkkenhaven",
+      "price": 125,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891858/099b1823-362d-4ac4-b08e-c38e866451ac",
+      "location": "Silkeborg",
+      "added": "19.10.2026",
+      "dbaLink": "https://www.dba.dk/25891858"
+    },
+    {
+      "id": "25891857",
+      "title": "The Puppy Listener",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891857/b6f95dde-370c-4aaa-a342-b0b17becf094",
+      "location": "Silkeborg",
+      "added": "24.10.2026",
+      "dbaLink": "https://www.dba.dk/25891857"
+    },
+    {
+      "id": "25891854",
+      "title": "Det Danske Folks Historie - Bind I og VII",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891854/e6e8149f-b738-48a5-96c8-76eb45110b1c",
+      "location": "Silkeborg",
+      "added": "24.10.2026",
+      "dbaLink": "https://www.dba.dk/25891854"
+    },
+    {
+      "id": "25891853",
+      "title": "Chakrahåndbogen",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891853/d9e2c67e-4feb-4364-99c0-7aa7e3aeb508",
+      "location": "Silkeborg",
+      "added": "24.10.2026",
+      "dbaLink": "https://www.dba.dk/25891853"
+    },
+    {
+      "id": "25891850",
+      "title": "Vegetarisk Køkken",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891850/bc683b80-bd00-4196-8bdf-8a575031f62e",
+      "location": "Silkeborg",
+      "added": "24.10.2026",
+      "dbaLink": "https://www.dba.dk/25891850"
+    },
+    {
       "id": "25891848",
       "title": "Sensitiv mor",
       "price": 50,
@@ -66,6 +1866,69 @@
       "dbaLink": "https://www.dba.dk/25891848"
     },
     {
+      "id": "25891847",
+      "title": "Kunstens Historie",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891847/d4a8694d-9d20-452b-b1bd-fc42a7e74fd6",
+      "location": "Silkeborg",
+      "added": "24.10.2026",
+      "dbaLink": "https://www.dba.dk/25891847"
+    },
+    {
+      "id": "25891846",
+      "title": "Dengang du var lille",
+      "price": 100,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891846/bff0204c-a560-4a60-b071-84ee7990c8f3",
+      "location": "Silkeborg",
+      "added": "24.10.2026",
+      "dbaLink": "https://www.dba.dk/25891846"
+    },
+    {
+      "id": "25891844",
+      "title": "Karpov - Korchnoi 78",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891844/c0ef1605-11b3-4f72-97db-ec69eee7b8d9",
+      "location": "Silkeborg",
+      "added": "25.10.2026",
+      "dbaLink": "https://www.dba.dk/25891844"
+    },
+    {
+      "id": "25891843",
+      "title": "Bent Larsen - 3 points forspring",
+      "price": 75,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891843/4011bb03-3f51-4512-89fa-ba7a8aacbd89",
+      "location": "Silkeborg",
+      "added": "25.10.2026",
+      "dbaLink": "https://www.dba.dk/25891843"
+    },
+    {
+      "id": "25891842",
+      "title": "50 udvalgte partier 1948-69",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891842/de831413-29fa-4228-bf2c-eefd1b2d25b0",
+      "location": "Silkeborg",
+      "added": "25.10.2026",
+      "dbaLink": "https://www.dba.dk/25891842"
+    },
+    {
+      "id": "25891841",
+      "title": "Åbningsspillet i skak",
+      "price": 150,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891841/d3fcbf32-99eb-427b-a0bf-4c1973bd764f",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/25891841"
+    },
+    {
+      "id": "25891839",
+      "title": "Aabningsspillet - Bind 3, 4, 11 og 12",
+      "price": 120,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25891839/61f27f27-f779-4c0f-a1d9-8e0257d6ffbf",
+      "location": "Silkeborg",
+      "added": "27.10.2026",
+      "dbaLink": "https://www.dba.dk/25891839"
+    },
+    {
       "id": "25890424",
       "title": "The Complete Illustrated Guide to Guns",
       "price": 150,
@@ -73,24 +1936,6 @@
       "location": "Silkeborg",
       "added": "16.10.2026",
       "dbaLink": "https://www.dba.dk/25890424"
-    },
-    {
-      "id": "25886958",
-      "title": "Strik i børnestørrelse",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25886958/34a826e0-0c75-4bc1-ae54-1f4d202cc2e9",
-      "location": "Silkeborg",
-      "added": "16.10.2026",
-      "dbaLink": "https://www.dba.dk/25886958"
-    },
-    {
-      "id": "25743190",
-      "title": "Alverdens Ordsprog & Talemåder 1+2",
-      "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25743190/7506cafa-7082-46ff-8515-f79954d7a26c",
-      "location": "Silkeborg",
-      "added": "12.10.2026",
-      "dbaLink": "https://www.dba.dk/25743190"
     },
     {
       "id": "25743189",
@@ -156,15 +2001,6 @@
       "dbaLink": "https://www.dba.dk/25743182"
     },
     {
-      "id": "25743181",
-      "title": "Byer & Riddere - udvidelse til The Settlers fra Catan",
-      "price": 300,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25743181/6c88a0a4-4da5-4161-9f82-0a841dfbc27e",
-      "location": "Silkeborg",
-      "added": "14.10.2026",
-      "dbaLink": "https://www.dba.dk/25743181"
-    },
-    {
       "id": "25743179",
       "title": "Skyskrabere",
       "price": 15,
@@ -199,15 +2035,6 @@
       "location": "Silkeborg",
       "added": "15.10.2026",
       "dbaLink": "https://www.dba.dk/25743176"
-    },
-    {
-      "id": "25743175",
-      "title": "200 Stk. Poker jetoner",
-      "price": 80,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25743175/a4838339-3e61-435c-86f1-a9e975a6829e",
-      "location": "Silkeborg",
-      "added": "15.10.2026",
-      "dbaLink": "https://www.dba.dk/25743175"
     },
     {
       "id": "25743174",
@@ -282,15 +2109,6 @@
       "dbaLink": "https://www.dba.dk/25743166"
     },
     {
-      "id": "25743165",
-      "title": "Mere leg med Patchwork",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25743165/1963815b-97bd-4388-8cc6-4f0c29b12ef3",
-      "location": "Silkeborg",
-      "added": "16.10.2026",
-      "dbaLink": "https://www.dba.dk/25743165"
-    },
-    {
       "id": "25743164",
       "title": "Patchwork Kolorit",
       "price": 60,
@@ -327,15 +2145,6 @@
       "dbaLink": "https://www.dba.dk/25743160"
     },
     {
-      "id": "25743052",
-      "title": "Salattøsen - Salater hele året rundt",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25743052/9a17a87c-6a77-479c-838f-abd7f4ec428b",
-      "location": "Silkeborg",
-      "added": "11.10.2026",
-      "dbaLink": "https://www.dba.dk/25743052"
-    },
-    {
       "id": "25703371",
       "title": "Jydske Købstæder",
       "price": 50,
@@ -345,15 +2154,6 @@
       "dbaLink": "https://www.dba.dk/25703371"
     },
     {
-      "id": "25614420",
-      "title": "Køkkenhaven - Den grønne arv",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25614420/6f90bd6d-5cb9-46ea-bd0e-1405bd60da03",
-      "location": "Silkeborg",
-      "added": "7.10.2026",
-      "dbaLink": "https://www.dba.dk/25614420"
-    },
-    {
       "id": "25614419",
       "title": "Hverdagsfavoritter",
       "price": 299,
@@ -361,15 +2161,6 @@
       "location": "Silkeborg",
       "added": "7.10.2026",
       "dbaLink": "https://www.dba.dk/25614419"
-    },
-    {
-      "id": "25614418",
-      "title": "Den store bog om dukketøj",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25614418/c473c9e9-62ed-4b2f-a4fa-ddb3194dead4",
-      "location": "Silkeborg",
-      "added": "7.10.2026",
-      "dbaLink": "https://www.dba.dk/25614418"
     },
     {
       "id": "25614416",
@@ -399,15 +2190,6 @@
       "dbaLink": "https://www.dba.dk/25614414"
     },
     {
-      "id": "25614411",
-      "title": "Silkeborg 1846-1996",
-      "price": 175,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25614411/8d42c311-cce1-43b3-bf84-e21d53b00228",
-      "location": "Silkeborg",
-      "added": "7.10.2026",
-      "dbaLink": "https://www.dba.dk/25614411"
-    },
-    {
       "id": "25614410",
       "title": "Håndbog i farveblyantsteknikker",
       "price": 40,
@@ -424,24 +2206,6 @@
       "location": "Silkeborg",
       "added": "7.10.2026",
       "dbaLink": "https://www.dba.dk/25614409"
-    },
-    {
-      "id": "25614407",
-      "title": "Engle du selv kan lave",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25614407/0b638306-e949-4889-bf35-066311aabaaf",
-      "location": "Silkeborg",
-      "added": "7.10.2026",
-      "dbaLink": "https://www.dba.dk/25614407"
-    },
-    {
-      "id": "25614405",
-      "title": "Klitter, Marsk og Vadehav - 18 kunstnere besøger Fanøs natur",
-      "price": 75,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25614405/277d2794-35d4-4648-b866-296bccc1e805",
-      "location": "Silkeborg",
-      "added": "7.10.2026",
-      "dbaLink": "https://www.dba.dk/25614405"
     },
     {
       "id": "25614403",
@@ -568,15 +2332,6 @@
       "location": "Silkeborg",
       "added": "11.10.2026",
       "dbaLink": "https://www.dba.dk/25614388"
-    },
-    {
-      "id": "25614387",
-      "title": "Den selvforsynende have",
-      "price": 200,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25614387/7f5ca9d7-14eb-4c4f-b990-41944da2a6cd",
-      "location": "Silkeborg",
-      "added": "11.10.2026",
-      "dbaLink": "https://www.dba.dk/25614387"
     },
     {
       "id": "25614374",
@@ -768,15 +2523,6 @@
       "dbaLink": "https://www.dba.dk/25547288"
     },
     {
-      "id": "25547287",
-      "title": "Low fodmap diet - giver ro i maven 3",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25547287/4107bb3e-2675-497d-9f26-36f6d5759da3",
-      "location": "Silkeborg",
-      "added": "5.10.2026",
-      "dbaLink": "https://www.dba.dk/25547287"
-    },
-    {
       "id": "25547285",
       "title": "Den Store Low Fodmap Kogebog",
       "price": 125,
@@ -793,15 +2539,6 @@
       "location": "Silkeborg",
       "added": "5.10.2026",
       "dbaLink": "https://www.dba.dk/25547284"
-    },
-    {
-      "id": "25547283",
-      "title": "Sous Vide i dit eget køkken",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25547283/7c0c8a7b-d771-4b21-8f7e-9e3f8279f997",
-      "location": "Silkeborg",
-      "added": "5.10.2026",
-      "dbaLink": "https://www.dba.dk/25547283"
     },
     {
       "id": "25547282",
@@ -966,15 +2703,6 @@
       "dbaLink": "https://www.dba.dk/25522765"
     },
     {
-      "id": "25463905",
-      "title": "Texas Instruments TI-68",
-      "price": 150,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25463905/a0023fd6-b12e-4ff2-9874-737f67d86fd1",
-      "location": "Silkeborg",
-      "added": "2.10.2026",
-      "dbaLink": "https://www.dba.dk/25463905"
-    },
-    {
       "id": "25463904",
       "title": "Alverdens Livretter",
       "price": 150,
@@ -991,6 +2719,15 @@
       "location": "Silkeborg",
       "added": "2.10.2026",
       "dbaLink": "https://www.dba.dk/25463903"
+    },
+    {
+      "id": "25463902",
+      "title": "Den store antiinflammatoriske kostguide",
+      "price": 75,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/25463902/27a337b9-b25a-4f21-aa1c-646681fcce49",
+      "location": "Silkeborg",
+      "added": "2.10.2026",
+      "dbaLink": "https://www.dba.dk/25463902"
     },
     {
       "id": "25463901",
@@ -1389,15 +3126,6 @@
       "dbaLink": "https://www.dba.dk/25299179"
     },
     {
-      "id": "25299178",
-      "title": "Flora i farver",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25299178/96c35aa9-f425-4d63-a3ba-0707fbb54475",
-      "location": "Silkeborg",
-      "added": "27.9.2026",
-      "dbaLink": "https://www.dba.dk/25299178"
-    },
-    {
       "id": "25299177",
       "title": "Sy selv",
       "price": 30,
@@ -1423,15 +3151,6 @@
       "location": "Silkeborg",
       "added": "27.9.2026",
       "dbaLink": "https://www.dba.dk/25299174"
-    },
-    {
-      "id": "25299173",
-      "title": "Lærebog i rammevævning",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25299173/35ef5e81-6be3-4709-94a2-fc1c8e3a0de7",
-      "location": "Silkeborg",
-      "added": "28.9.2026",
-      "dbaLink": "https://www.dba.dk/25299173"
     },
     {
       "id": "25298904",
@@ -1477,15 +3196,6 @@
       "location": "Silkeborg",
       "added": "25.9.2026",
       "dbaLink": "https://www.dba.dk/25254127"
-    },
-    {
-      "id": "25254126",
-      "title": "Lampeskærme",
-      "price": 60,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25254126/556cdb63-f8ee-484f-9c93-e6a95599c3c3",
-      "location": "Silkeborg",
-      "added": "25.9.2026",
-      "dbaLink": "https://www.dba.dk/25254126"
     },
     {
       "id": "25254125",
@@ -1558,15 +3268,6 @@
       "location": "Silkeborg",
       "added": "26.9.2026",
       "dbaLink": "https://www.dba.dk/25254116"
-    },
-    {
-      "id": "25254115",
-      "title": "Verdens Lande og Flag",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25254115/59debf2d-937a-4e77-b44f-878533353a8b",
-      "location": "Silkeborg",
-      "added": "26.9.2026",
-      "dbaLink": "https://www.dba.dk/25254115"
     },
     {
       "id": "25254113",
@@ -1659,15 +3360,6 @@
       "dbaLink": "https://www.dba.dk/25254100"
     },
     {
-      "id": "25254098",
-      "title": "Frugt og bær i haven",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25254098/824da34e-8262-4e66-8036-bb932be5c2ae",
-      "location": "Silkeborg",
-      "added": "27.9.2026",
-      "dbaLink": "https://www.dba.dk/25254098"
-    },
-    {
       "id": "25254097",
       "title": "Fejden om ymerbrønden",
       "price": 299,
@@ -1686,15 +3378,6 @@
       "dbaLink": "https://www.dba.dk/25254095"
     },
     {
-      "id": "25254094",
-      "title": "Når du flytter hjemmefra",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25254094/6cf4cb8d-4ec9-46e1-a91a-384dde096536",
-      "location": "Silkeborg",
-      "added": "27.9.2026",
-      "dbaLink": "https://www.dba.dk/25254094"
-    },
-    {
       "id": "25254092",
       "title": "Pigespejderbogen",
       "price": 200,
@@ -1702,15 +3385,6 @@
       "location": "Silkeborg",
       "added": "27.9.2026",
       "dbaLink": "https://www.dba.dk/25254092"
-    },
-    {
-      "id": "25254083",
-      "title": "Tøj og funktion",
-      "price": 60,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/25254083/8b14ed06-eff4-46ac-872e-983850271e32",
-      "location": "Silkeborg",
-      "added": "25.9.2026",
-      "dbaLink": "https://www.dba.dk/25254083"
     },
     {
       "id": "24885294",
@@ -1740,15 +3414,6 @@
       "dbaLink": "https://www.dba.dk/24884038"
     },
     {
-      "id": "24884036",
-      "title": "Akvariefisk - opsætning og vedligeholdelse af det perfekte akvarium",
-      "price": 30,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/24884036/1797ef68-9c0f-4f51-8de4-8bc22f9062ed",
-      "location": "Silkeborg",
-      "added": "13.9.2026",
-      "dbaLink": "https://www.dba.dk/24884036"
-    },
-    {
       "id": "24884035",
       "title": "Hæklebogen",
       "price": 25,
@@ -1756,15 +3421,6 @@
       "location": "Silkeborg",
       "added": "13.9.2026",
       "dbaLink": "https://www.dba.dk/24884035"
-    },
-    {
-      "id": "24884034",
-      "title": "Kombucha - en levende te",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/24884034/9696dc5b-3815-42d8-9c1f-73e08de49d74",
-      "location": "Silkeborg",
-      "added": "13.9.2026",
-      "dbaLink": "https://www.dba.dk/24884034"
     },
     {
       "id": "24884032",
@@ -1855,15 +3511,6 @@
       "location": "Silkeborg",
       "added": "24.9.2026",
       "dbaLink": "https://www.dba.dk/24884017"
-    },
-    {
-      "id": "24884016",
-      "title": "Mønstertegning til kniplinger",
-      "price": 150,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/24884016/ef7df63b-8156-45bf-8830-38eb752eb799",
-      "location": "Silkeborg",
-      "added": "24.9.2026",
-      "dbaLink": "https://www.dba.dk/24884016"
     },
     {
       "id": "24884015",
@@ -2010,15 +3657,6 @@
       "dbaLink": "https://www.dba.dk/24798544"
     },
     {
-      "id": "24798543",
-      "title": "De Psykiske Centre",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/24798543/2641b2fb-f838-42c0-8569-03b0249d8552",
-      "location": "Silkeborg",
-      "added": "12.9.2026",
-      "dbaLink": "https://www.dba.dk/24798543"
-    },
-    {
       "id": "24798542",
       "title": "Dødsøjeblikket - og derefter",
       "price": 75,
@@ -2127,15 +3765,6 @@
       "dbaLink": "https://www.dba.dk/24798530"
     },
     {
-      "id": "24798529",
-      "title": "Gaia - et nyt syn på jordens liv",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/24798529/12bd7abf-948e-42bd-a9c7-0096fd045945",
-      "location": "Silkeborg",
-      "added": "12.9.2026",
-      "dbaLink": "https://www.dba.dk/24798529"
-    },
-    {
       "id": "24798528",
       "title": "Kvalitative meninger",
       "price": 100,
@@ -2163,15 +3792,6 @@
       "dbaLink": "https://www.dba.dk/24798526"
     },
     {
-      "id": "24798524",
-      "title": "Borgslægtens historie",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/24798524/2d0b1a65-5f2a-461e-9926-e93d71c5f207",
-      "location": "Silkeborg",
-      "added": "12.9.2026",
-      "dbaLink": "https://www.dba.dk/24798524"
-    },
-    {
       "id": "24798523",
       "title": "Verdens Herre",
       "price": 200,
@@ -2188,24 +3808,6 @@
       "location": "Silkeborg",
       "added": "12.9.2026",
       "dbaLink": "https://www.dba.dk/24798522"
-    },
-    {
-      "id": "24798521",
-      "title": "Musikkens historie som tegneserie",
-      "price": 10,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/24798521/d0e0f2be-04fa-470d-ae89-6c884c907d93",
-      "location": "Silkeborg",
-      "added": "12.9.2026",
-      "dbaLink": "https://www.dba.dk/24798521"
-    },
-    {
-      "id": "24798520",
-      "title": "Diætistens kogebog",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/24798520/c40f7e58-5dfc-428b-bd0a-a6ca203047d2",
-      "location": "Silkeborg",
-      "added": "12.9.2026",
-      "dbaLink": "https://www.dba.dk/24798520"
     },
     {
       "id": "24798519",
@@ -2280,24 +3882,6 @@
       "dbaLink": "https://www.dba.dk/23942444"
     },
     {
-      "id": "23942443",
-      "title": "300 stk. poker jetoner i aluminiumskuffert",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23942443/d3161781-fab5-4c8d-8ef5-a460a9221384",
-      "location": "Silkeborg",
-      "added": "14.8.2026",
-      "dbaLink": "https://www.dba.dk/23942443"
-    },
-    {
-      "id": "23942441",
-      "title": "Heksemesteren 1-15 (KOMPLET)",
-      "price": 900,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23942441/a460f9f1-8e5e-4c86-817e-d8bc87d74ddd",
-      "location": "Silkeborg",
-      "added": "10.9.2026",
-      "dbaLink": "https://www.dba.dk/23942441"
-    },
-    {
       "id": "23942440",
       "title": "Bag i din airfryer",
       "price": 30,
@@ -2305,15 +3889,6 @@
       "location": "Silkeborg",
       "added": "10.9.2026",
       "dbaLink": "https://www.dba.dk/23942440"
-    },
-    {
-      "id": "23942437",
-      "title": "Noder, Rytmer og Toner",
-      "price": 200,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23942437/06fac0b5-3e79-4260-8fb0-0cd3a520f50a",
-      "location": "Silkeborg",
-      "added": "10.9.2026",
-      "dbaLink": "https://www.dba.dk/23942437"
     },
     {
       "id": "23942435",
@@ -2460,15 +4035,6 @@
       "dbaLink": "https://www.dba.dk/23942247"
     },
     {
-      "id": "23941273",
-      "title": "Helene Schjerfbeck",
-      "price": 125,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23941273/100df860-0c2c-40cd-b964-2d5b0d7a8f43",
-      "location": "Silkeborg",
-      "added": "13.8.2026",
-      "dbaLink": "https://www.dba.dk/23941273"
-    },
-    {
       "id": "23941272",
       "title": "The Language of Post-Modern Architecture",
       "price": 100,
@@ -2548,15 +4114,6 @@
       "location": "Silkeborg",
       "added": "4.8.2026",
       "dbaLink": "https://www.dba.dk/23664031"
-    },
-    {
-      "id": "23664028",
-      "title": "Ny Håndbog i Ølbrygning",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23664028/3a795a51-6885-47d3-807c-5dd7d7677ce3",
-      "location": "Silkeborg",
-      "added": "4.8.2026",
-      "dbaLink": "https://www.dba.dk/23664028"
     },
     {
       "id": "23664023",
@@ -2696,7 +4253,7 @@
     {
       "id": "23664000",
       "title": "4 uger med keto",
-      "price": 50,
+      "price": 40,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/23664000/d1dbb28a-5205-474c-b0ba-67e12c520b4e",
       "location": "Silkeborg",
       "added": "12.8.2026",
@@ -2829,15 +4386,6 @@
       "dbaLink": "https://www.dba.dk/23610624"
     },
     {
-      "id": "23610622",
-      "title": "2 bøger af Troels Kløvedal",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23610622/bea0b08b-342f-486a-9122-a4b2a4485921",
-      "location": "Silkeborg",
-      "added": "4.8.2026",
-      "dbaLink": "https://www.dba.dk/23610622"
-    },
-    {
       "id": "23610621",
       "title": "Isis Kemi C",
       "price": 80,
@@ -2913,7 +4461,7 @@
       "id": "23126949",
       "title": "En ny begyndelse - Håndbog i forvandling og lykke",
       "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23126949/f0ed1f9f-3bb5-4ab3-b786-bdd6a60b6075",
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/23126949/9cf8c8dd-dbad-4150-a9b1-027baf40f9a5",
       "location": "Silkeborg",
       "added": "18.7.2026",
       "dbaLink": "https://www.dba.dk/23126949"
@@ -2926,24 +4474,6 @@
       "location": "Silkeborg",
       "added": "18.7.2026",
       "dbaLink": "https://www.dba.dk/23126948"
-    },
-    {
-      "id": "23126947",
-      "title": "Sjæleskæbner",
-      "price": 200,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23126947/3ee50d89-44fd-4595-98b8-e688da8e63d7",
-      "location": "Silkeborg",
-      "added": "18.7.2026",
-      "dbaLink": "https://www.dba.dk/23126947"
-    },
-    {
-      "id": "23126946",
-      "title": "Sjælerejser",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23126946/dd1f11cc-0ce7-4dbf-8149-ee85017af139",
-      "location": "Silkeborg",
-      "added": "18.7.2026",
-      "dbaLink": "https://www.dba.dk/23126946"
     },
     {
       "id": "23126945",
@@ -3018,15 +4548,6 @@
       "dbaLink": "https://www.dba.dk/23126937"
     },
     {
-      "id": "23126936",
-      "title": "Økologisk Køkkenhave",
-      "price": 60,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23126936/dcf48f44-0f88-4a05-aedb-d88b5102415a",
-      "location": "Silkeborg",
-      "added": "18.7.2026",
-      "dbaLink": "https://www.dba.dk/23126936"
-    },
-    {
       "id": "23126935",
       "title": "Drømme Dejlig Sex",
       "price": 35,
@@ -3043,15 +4564,6 @@
       "location": "Silkeborg",
       "added": "18.7.2026",
       "dbaLink": "https://www.dba.dk/23126934"
-    },
-    {
-      "id": "23126933",
-      "title": "Drivbænke",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/23126933/be69d23a-4325-4cf8-92a4-c696fda4de06",
-      "location": "Silkeborg",
-      "added": "19.7.2026",
-      "dbaLink": "https://www.dba.dk/23126933"
     },
     {
       "id": "23126930",
@@ -3142,15 +4654,6 @@
       "location": "Silkeborg",
       "added": "7.7.2026",
       "dbaLink": "https://www.dba.dk/22841322"
-    },
-    {
-      "id": "22841321",
-      "title": "Elsk dig selv",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/22841321/39692c50-4310-4468-802f-39fe2cada7c0",
-      "location": "Silkeborg",
-      "added": "7.7.2026",
-      "dbaLink": "https://www.dba.dk/22841321"
     },
     {
       "id": "22841319",
@@ -3297,15 +4800,6 @@
       "dbaLink": "https://www.dba.dk/22796982"
     },
     {
-      "id": "22796980",
-      "title": "Tyrkisk Dansk Ordbog",
-      "price": 80,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/22796980/ce374800-1416-4c23-a8a0-8eb5fb845d90",
-      "location": "Silkeborg",
-      "added": "5.7.2026",
-      "dbaLink": "https://www.dba.dk/22796980"
-    },
-    {
       "id": "22796978",
       "title": "Atlantis bøgerne - 8 bind",
       "price": 60,
@@ -3349,15 +4843,6 @@
       "location": "Silkeborg",
       "added": "7.7.2026",
       "dbaLink": "https://www.dba.dk/22796971"
-    },
-    {
-      "id": "22796968",
-      "title": "Cavalieren",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/22796968/7bc93c9a-d87c-4f1e-837d-e953c5bbb264",
-      "location": "Silkeborg",
-      "added": "7.7.2026",
-      "dbaLink": "https://www.dba.dk/22796968"
     },
     {
       "id": "22796966",
@@ -3425,8 +4910,8 @@
     {
       "id": "22796957",
       "title": "Keto på 4 uger",
-      "price": 80,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/22796957/76335561-ab26-4c70-8c40-feebf36cf822",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/22796957/a3fab51a-f829-42dc-9f23-b9cfd854fa74",
       "location": "Silkeborg",
       "added": "7.7.2026",
       "dbaLink": "https://www.dba.dk/22796957"
@@ -3493,15 +4978,6 @@
       "location": "Silkeborg",
       "added": "26.8.2026",
       "dbaLink": "https://www.dba.dk/22576332"
-    },
-    {
-      "id": "22576330",
-      "title": "300 stk. poker jetoner i aluminiumskuffert",
-      "price": 150,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/22576330/328aa8d9-4ec8-45aa-8ecf-900f4ca3b4fd",
-      "location": "Silkeborg",
-      "added": "26.8.2026",
-      "dbaLink": "https://www.dba.dk/22576330"
     },
     {
       "id": "22576329",
@@ -3594,15 +5070,6 @@
       "dbaLink": "https://www.dba.dk/22220000"
     },
     {
-      "id": "22219999",
-      "title": "Drageherren del 1-4",
-      "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/22219999/3675f478-5cc8-4f8f-9735-85d4d27edf2b",
-      "location": "Silkeborg",
-      "added": "13.8.2026",
-      "dbaLink": "https://www.dba.dk/22219999"
-    },
-    {
       "id": "22219998",
       "title": "Indian Cookin",
       "price": 100,
@@ -3675,31 +5142,13 @@
       "dbaLink": "https://www.dba.dk/22219989"
     },
     {
-      "id": "22219988",
-      "title": "Hæklede Pusledyr",
-      "price": 30,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/22219988/db874b63-6995-440e-82e3-123e3608f022",
-      "location": "Silkeborg",
-      "added": "13.8.2026",
-      "dbaLink": "https://www.dba.dk/22219988"
-    },
-    {
       "id": "22219984",
-      "title": "Tekniks Leksikon I-V",
+      "title": "Teknisk Leksikon I-V",
       "price": 400,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/22219984/55978a81-c821-446c-97af-162c60578c59",
       "location": "Silkeborg",
       "added": "26.8.2026",
       "dbaLink": "https://www.dba.dk/22219984"
-    },
-    {
-      "id": "22219983",
-      "title": "Flikflak 1-2",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/22219983/00cc7eba-4915-4398-a863-f4a5fb8bc660",
-      "location": "Silkeborg",
-      "added": "26.8.2026",
-      "dbaLink": "https://www.dba.dk/22219983"
     },
     {
       "id": "21841474",
@@ -3736,15 +5185,6 @@
       "location": "Silkeborg",
       "added": "31.7.2026",
       "dbaLink": "https://www.dba.dk/21829412"
-    },
-    {
-      "id": "21829410",
-      "title": "Læg smerterne på hylden",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/21829410/83c93bd0-7d08-4998-968a-6e0444a2313c",
-      "location": "Silkeborg",
-      "added": "31.7.2026",
-      "dbaLink": "https://www.dba.dk/21829410"
     },
     {
       "id": "21829408",
@@ -3817,15 +5257,6 @@
       "location": "Silkeborg",
       "added": "31.7.2026",
       "dbaLink": "https://www.dba.dk/21829398"
-    },
-    {
-      "id": "21829396",
-      "title": "Mesterkokkens bagebog",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/21829396/4106f291-1324-460c-b813-70a5c80c8dd5",
-      "location": "Silkeborg",
-      "added": "31.7.2026",
-      "dbaLink": "https://www.dba.dk/21829396"
     },
     {
       "id": "21829393",
@@ -3961,15 +5392,6 @@
       "location": "Silkeborg",
       "added": "28.7.2026",
       "dbaLink": "https://www.dba.dk/21641990"
-    },
-    {
-      "id": "21641989",
-      "title": "Salmer og sange i skole og kirke",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/21641989/d064d005-718f-4a76-a3a7-0c3c2b6c03d6",
-      "location": "Silkeborg",
-      "added": "28.7.2026",
-      "dbaLink": "https://www.dba.dk/21641989"
     },
     {
       "id": "21641987",
@@ -4152,15 +5574,6 @@
       "dbaLink": "https://www.dba.dk/21284808"
     },
     {
-      "id": "21284805",
-      "title": "Atomfysik og menneskelig erkendelse",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/21284805/998b128a-2fbc-4ff1-bac6-5eb84fd9eaef",
-      "location": "Silkeborg",
-      "added": "18.7.2026",
-      "dbaLink": "https://www.dba.dk/21284805"
-    },
-    {
       "id": "21284801",
       "title": "Just Memories - Peter Lundberg",
       "price": 299,
@@ -4330,15 +5743,6 @@
       "location": "Silkeborg",
       "added": "4.7.2026",
       "dbaLink": "https://www.dba.dk/21078229"
-    },
-    {
-      "id": "21078228",
-      "title": "Masterclass",
-      "price": 200,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/21078228/e9c655ed-a470-41c8-84c9-62d017fc8c82",
-      "location": "Silkeborg",
-      "added": "8.7.2026",
-      "dbaLink": "https://www.dba.dk/21078228"
     },
     {
       "id": "21078225",
@@ -4566,15 +5970,6 @@
       "dbaLink": "https://www.dba.dk/20979510"
     },
     {
-      "id": "20979509",
-      "title": "Politiske Ideologier - Fra Platon til Mao",
-      "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20979509/62adad09-41e4-4cb5-b0a1-bb7f80374802",
-      "location": "Silkeborg",
-      "added": "30.8.2026",
-      "dbaLink": "https://www.dba.dk/20979509"
-    },
-    {
       "id": "20979507",
       "title": "Planter i boligen",
       "price": 40,
@@ -4692,15 +6087,6 @@
       "dbaLink": "https://www.dba.dk/20932044"
     },
     {
-      "id": "20902272",
-      "title": "Hp 410a magenta printerpatron",
-      "price": 300,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20902272/cff60d70-2c94-4ca0-8404-092a6f95a7aa",
-      "location": "Silkeborg",
-      "added": "26.8.2026",
-      "dbaLink": "https://www.dba.dk/20902272"
-    },
-    {
       "id": "20902271",
       "title": "Vor Jord - En billedgeografi for alle",
       "price": 50,
@@ -4809,15 +6195,6 @@
       "dbaLink": "https://www.dba.dk/20902247"
     },
     {
-      "id": "20902246",
-      "title": "På rejse i Italien",
-      "price": 80,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20902246/9bfead76-60ae-4d5c-b3f0-14cc9134f472",
-      "location": "Silkeborg",
-      "added": "28.8.2026",
-      "dbaLink": "https://www.dba.dk/20902246"
-    },
-    {
       "id": "20902244",
       "title": "Svarfdælasagaen 1-3",
       "price": 250,
@@ -4845,24 +6222,6 @@
       "dbaLink": "https://www.dba.dk/20902241"
     },
     {
-      "id": "20902240",
-      "title": "Henrik Ibsen Samlede Digterverker",
-      "price": 200,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20902240/efdfd53a-9f76-4e04-a5ad-52e56c91c19d",
-      "location": "Silkeborg",
-      "added": "28.8.2026",
-      "dbaLink": "https://www.dba.dk/20902240"
-    },
-    {
-      "id": "20902239",
-      "title": "Kærlighedsforhold - Normalitet og patologi",
-      "price": 30,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20902239/6dbb1d3a-3292-4a3d-81b4-fc37f93cce3d",
-      "location": "Silkeborg",
-      "added": "28.8.2026",
-      "dbaLink": "https://www.dba.dk/20902239"
-    },
-    {
       "id": "20902238",
       "title": "Kvindefælder",
       "price": 65,
@@ -4870,15 +6229,6 @@
       "location": "Silkeborg",
       "added": "28.8.2026",
       "dbaLink": "https://www.dba.dk/20902238"
-    },
-    {
-      "id": "20902235",
-      "title": "Meditation og spirituel materialisme",
-      "price": 55,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20902235/ba5b304d-58d8-4e1e-ae7a-3fe6de7047fa",
-      "location": "Silkeborg",
-      "added": "28.8.2026",
-      "dbaLink": "https://www.dba.dk/20902235"
     },
     {
       "id": "20902234",
@@ -4962,15 +6312,6 @@
       "dbaLink": "https://www.dba.dk/20845292"
     },
     {
-      "id": "20838663",
-      "title": "Vævebog: Rammevæv - Skaftevæv",
-      "price": 250,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20838663/44571172-6c29-477b-8409-5347388acf20",
-      "location": "Silkeborg",
-      "added": "23.8.2026",
-      "dbaLink": "https://www.dba.dk/20838663"
-    },
-    {
       "id": "20838473",
       "title": "Håndsyede dukker - Dukketøj og møbler",
       "price": 200,
@@ -4989,15 +6330,6 @@
       "dbaLink": "https://www.dba.dk/20838472"
     },
     {
-      "id": "20838470",
-      "title": "Frk. Jensens Kogebog - Jubilæumsudgave 1901-2001",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20838470/fbb6162c-d54b-4c6b-ac1e-55342aac9b8b",
-      "location": "Silkeborg",
-      "added": "23.8.2026",
-      "dbaLink": "https://www.dba.dk/20838470"
-    },
-    {
       "id": "20838468",
       "title": "Den store bog om urter",
       "price": 110,
@@ -5014,15 +6346,6 @@
       "location": "Silkeborg",
       "added": "23.8.2026",
       "dbaLink": "https://www.dba.dk/20838466"
-    },
-    {
-      "id": "20838465",
-      "title": "Grundrids af teknisk tegning - 5. Udgave",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20838465/42ce4bec-4b91-4065-93dd-9ec386815738",
-      "location": "Silkeborg",
-      "added": "23.8.2026",
-      "dbaLink": "https://www.dba.dk/20838465"
     },
     {
       "id": "20838462",
@@ -5088,6 +6411,15 @@
       "dbaLink": "https://www.dba.dk/20838452"
     },
     {
+      "id": "20838449",
+      "title": "Jeg er Jæger",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/20838449/0ed4d3df-68aa-401f-8af4-8e5021bd3ccd",
+      "location": "Silkeborg",
+      "added": "24.8.2026",
+      "dbaLink": "https://www.dba.dk/20838449"
+    },
+    {
       "id": "20838448",
       "title": "Bækkenbundens Optræning",
       "price": 35,
@@ -5122,15 +6454,6 @@
       "location": "Silkeborg",
       "added": "26.8.2026",
       "dbaLink": "https://www.dba.dk/20838443"
-    },
-    {
-      "id": "20838442",
-      "title": "Om at tale så mine børn lytter og at lytte så de taler",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20838442/90419a1e-2661-481c-9aec-d370573bf124",
-      "location": "Silkeborg",
-      "added": "26.8.2026",
-      "dbaLink": "https://www.dba.dk/20838442"
     },
     {
       "id": "20838440",
@@ -5234,7 +6557,7 @@
     {
       "id": "20603579",
       "title": "Sjæle-Skat - Antik bog fra 1753",
-      "price": 800,
+      "price": 753,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/20603579/9fe0c483-b9ed-47c0-ab84-a4becf9dba47",
       "location": "Silkeborg",
       "added": "15.8.2026",
@@ -5320,15 +6643,6 @@
       "location": "Silkeborg",
       "added": "12.8.2026",
       "dbaLink": "https://www.dba.dk/20475761"
-    },
-    {
-      "id": "20475758",
-      "title": "Camillas Havebog",
-      "price": 55,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20475758/ff4e93a4-e1b4-4b5f-90d0-1a0d6398b711",
-      "location": "Silkeborg",
-      "added": "16.10.2026",
-      "dbaLink": "https://www.dba.dk/20475758"
     },
     {
       "id": "20475756",
@@ -5475,15 +6789,6 @@
       "dbaLink": "https://www.dba.dk/20468820"
     },
     {
-      "id": "20468819",
-      "title": "Hermès Pop-up",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20468819/347eb79b-18c3-4b4a-b65c-fef612ccf31d",
-      "location": "Silkeborg",
-      "added": "11.8.2026",
-      "dbaLink": "https://www.dba.dk/20468819"
-    },
-    {
       "id": "20468818",
       "title": "Krydderurter",
       "price": 50,
@@ -5545,15 +6850,6 @@
       "location": "Silkeborg",
       "added": "5.8.2026",
       "dbaLink": "https://www.dba.dk/20286500"
-    },
-    {
-      "id": "20285020",
-      "title": "Politikens Retskrivningsordbog",
-      "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20285020/d815c891-98e9-4775-81a2-9556e0e9a0d2",
-      "location": "Silkeborg",
-      "added": "5.8.2026",
-      "dbaLink": "https://www.dba.dk/20285020"
     },
     {
       "id": "20285019",
@@ -5790,15 +7086,6 @@
       "dbaLink": "https://www.dba.dk/20186760"
     },
     {
-      "id": "20186758",
-      "title": "Lær at tegne heste og ponyer",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20186758/23a60041-e84f-4332-a074-1e56e41a0a40",
-      "location": "Silkeborg",
-      "added": "14.10.2026",
-      "dbaLink": "https://www.dba.dk/20186758"
-    },
-    {
       "id": "20186757",
       "title": "Sexnumre",
       "price": 35,
@@ -5815,6 +7102,15 @@
       "location": "Silkeborg",
       "added": "3.8.2026",
       "dbaLink": "https://www.dba.dk/20186755"
+    },
+    {
+      "id": "20186753",
+      "title": "Grønne Spirer - Alt om vegansk ernæring til børn",
+      "price": 90,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/20186753/602aad8e-be8c-49a0-9fd4-8fb98837a37f",
+      "location": "Silkeborg",
+      "added": "25.11.2026",
+      "dbaLink": "https://www.dba.dk/20186753"
     },
     {
       "id": "20186752",
@@ -5959,15 +7255,6 @@
       "location": "Silkeborg",
       "added": "1.8.2026",
       "dbaLink": "https://www.dba.dk/20148489"
-    },
-    {
-      "id": "20148488",
-      "title": "Mozart",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/20148488/2b6323e9-e704-4772-82c3-a589c2e7c072",
-      "location": "Silkeborg",
-      "added": "1.8.2026",
-      "dbaLink": "https://www.dba.dk/20148488"
     },
     {
       "id": "20148479",
@@ -6503,7 +7790,7 @@
     {
       "id": "19789166",
       "title": "Værkstedsteknik - Lærebog i smede- og maskinarbejde",
-      "price": 85,
+      "price": 75,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/19789166/0731484b-61de-4bc1-a502-36789b202297",
       "location": "Silkeborg",
       "added": "21.7.2026",
@@ -6573,24 +7860,6 @@
       "dbaLink": "https://www.dba.dk/19741741"
     },
     {
-      "id": "19741739",
-      "title": "Nebulizer compressor system",
-      "price": 150,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19741739/b901d76c-590c-48fb-9dd6-b1035933998c",
-      "location": "Silkeborg",
-      "added": "21.7.2026",
-      "dbaLink": "https://www.dba.dk/19741739"
-    },
-    {
-      "id": "19741738",
-      "title": "Mam brystpumpe",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19741738/1b66e3c4-ceca-485c-ab9c-b049893620b4",
-      "location": "Silkeborg",
-      "added": "21.7.2026",
-      "dbaLink": "https://www.dba.dk/19741738"
-    },
-    {
       "id": "19741736",
       "title": "Beemoo elektronisk brystpumpe",
       "price": 150,
@@ -6607,15 +7876,6 @@
       "location": "Silkeborg",
       "added": "20.7.2026",
       "dbaLink": "https://www.dba.dk/19741180"
-    },
-    {
-      "id": "19732592",
-      "title": "Danske Julefortællinger - Fra St. St. Blicher til Villy Sørensen",
-      "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19732592/a156faf2-edb0-4505-a354-eedc43cadec9",
-      "location": "Silkeborg",
-      "added": "20.7.2026",
-      "dbaLink": "https://www.dba.dk/19732592"
     },
     {
       "id": "19732584",
@@ -6735,15 +7995,6 @@
       "dbaLink": "https://www.dba.dk/19726463"
     },
     {
-      "id": "19726460",
-      "title": "Boundary Spanning Leadership",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19726460/fa88ea4a-a97c-48f3-a217-bb1b589e86cd",
-      "location": "Silkeborg",
-      "added": "20.7.2026",
-      "dbaLink": "https://www.dba.dk/19726460"
-    },
-    {
       "id": "19726459",
       "title": "Coach dig til succes - skab balance i dit liv",
       "price": 25,
@@ -6789,15 +8040,6 @@
       "dbaLink": "https://www.dba.dk/19726451"
     },
     {
-      "id": "19726449",
-      "title": "Daglig mad til to",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19726449/fae576a7-fd49-4b16-883d-d297df8ca465",
-      "location": "Silkeborg",
-      "added": "20.7.2026",
-      "dbaLink": "https://www.dba.dk/19726449"
-    },
-    {
       "id": "19709888",
       "title": "Min bil og jeg",
       "price": 50,
@@ -6832,15 +8074,6 @@
       "location": "Silkeborg",
       "added": "18.7.2026",
       "dbaLink": "https://www.dba.dk/19673341"
-    },
-    {
-      "id": "19673340",
-      "title": "Håndmalet russisk skaksæt med matrjosjka-figurer",
-      "price": 800,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19673340/2b08a624-9ddd-40f9-8a18-c77e8ec1b19e",
-      "location": "Silkeborg",
-      "added": "18.7.2026",
-      "dbaLink": "https://www.dba.dk/19673340"
     },
     {
       "id": "19673338",
@@ -6913,15 +8146,6 @@
       "location": "Silkeborg",
       "added": "20.7.2026",
       "dbaLink": "https://www.dba.dk/19673326"
-    },
-    {
-      "id": "19673323",
-      "title": "Bogen om kortspil",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19673323/71f6d320-897b-4cb6-b810-b9377b5c7ecf",
-      "location": "Silkeborg",
-      "added": "20.7.2026",
-      "dbaLink": "https://www.dba.dk/19673323"
     },
     {
       "id": "19673322",
@@ -7068,15 +8292,6 @@
       "dbaLink": "https://www.dba.dk/19548566"
     },
     {
-      "id": "19548561",
-      "title": "Sam's kryds og tværs ordbog",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19548561/e2ae48b5-65a8-44c1-9a8d-1a156ab61c0c",
-      "location": "Silkeborg",
-      "added": "13.7.2026",
-      "dbaLink": "https://www.dba.dk/19548561"
-    },
-    {
       "id": "19548558",
       "title": "Mariager-bogen 76",
       "price": 75,
@@ -7120,15 +8335,6 @@
       "location": "Silkeborg",
       "added": "17.7.2026",
       "dbaLink": "https://www.dba.dk/19548541"
-    },
-    {
-      "id": "19548539",
-      "title": "Melody Harp",
-      "price": 200,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19548539/bcf0780e-0fe8-4934-834b-ea50719ca758",
-      "location": "Silkeborg",
-      "added": "17.7.2026",
-      "dbaLink": "https://www.dba.dk/19548539"
     },
     {
       "id": "19518394",
@@ -7293,15 +8499,6 @@
       "dbaLink": "https://www.dba.dk/19510951"
     },
     {
-      "id": "19379618",
-      "title": "Mephisto Chess Trainer",
-      "price": 400,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19379618/ccb4a135-fc95-4b52-9b21-1b8ef773fb86",
-      "location": "Silkeborg",
-      "added": "9.7.2026",
-      "dbaLink": "https://www.dba.dk/19379618"
-    },
-    {
       "id": "19379616",
       "title": "Spisepladser + Soveværelser",
       "price": 50,
@@ -7411,9 +8608,9 @@
     },
     {
       "id": "19272295",
-      "title": "3 illustrerede H. C. Andersen bøger",
+      "title": "2 illustrerede H. C. Andersen bøger",
       "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19272295/4c7ce6c1-dd2c-46fc-a3f0-99a6ac7e400b",
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/19272295/ff6f47ce-9064-4f5b-967a-45c2f6620750",
       "location": "Silkeborg",
       "added": "5.7.2026",
       "dbaLink": "https://www.dba.dk/19272295"
@@ -7498,15 +8695,6 @@
       "location": "Silkeborg",
       "added": "5.7.2026",
       "dbaLink": "https://www.dba.dk/19266656"
-    },
-    {
-      "id": "19266653",
-      "title": "Citroner",
-      "price": 150,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19266653/5dd0d018-210c-4b06-b261-a37c91c163bc",
-      "location": "Silkeborg",
-      "added": "5.7.2026",
-      "dbaLink": "https://www.dba.dk/19266653"
     },
     {
       "id": "19266652",
@@ -7619,20 +8807,11 @@
     {
       "id": "19262252",
       "title": "Medicinsk Kompendium Bind 1 + 2 - 15. Udgave",
-      "price": 800,
+      "price": 700,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/19262252/44e914d8-7761-4fd8-8c55-0ce40c2b03ec",
       "location": "Silkeborg",
       "added": "5.7.2026",
       "dbaLink": "https://www.dba.dk/19262252"
-    },
-    {
-      "id": "19262079",
-      "title": "Hohner Melodica Soprano melodica grøn i original taske",
-      "price": 600,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/19262079/648b64bb-59d9-4376-951c-ea031dadc745",
-      "location": "Silkeborg",
-      "added": "5.7.2026",
-      "dbaLink": "https://www.dba.dk/19262079"
     },
     {
       "id": "18503120",
@@ -7660,15 +8839,6 @@
       "location": "Silkeborg",
       "added": "8.8.2026",
       "dbaLink": "https://www.dba.dk/18502872"
-    },
-    {
-      "id": "18502611",
-      "title": "Politikens Anatomiske Atlas",
-      "price": 75,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/18502611/1bb1ca03-27ff-4e1c-bc28-257bdbc02d44",
-      "location": "Silkeborg",
-      "added": "8.8.2026",
-      "dbaLink": "https://www.dba.dk/18502611"
     },
     {
       "id": "18502525",
@@ -7777,15 +8947,6 @@
       "location": "Silkeborg",
       "added": "2.8.2026",
       "dbaLink": "https://www.dba.dk/18307061"
-    },
-    {
-      "id": "18306468",
-      "title": "Hjælp dit barn med matematik",
-      "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/18306468/36b86b1a-5eb4-4ea7-b179-1df453e63a51",
-      "location": "Silkeborg",
-      "added": "5.8.2026",
-      "dbaLink": "https://www.dba.dk/18306468"
     },
     {
       "id": "18299936",
@@ -7912,15 +9073,6 @@
       "location": "Silkeborg",
       "added": "28.7.2026",
       "dbaLink": "https://www.dba.dk/18128636"
-    },
-    {
-      "id": "18128527",
-      "title": "Kunsten at tillade din tankes kraft",
-      "price": 30,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/18128527/9e5cca50-0d4a-4058-a569-ae6c331eb686",
-      "location": "Silkeborg",
-      "added": "28.7.2026",
-      "dbaLink": "https://www.dba.dk/18128527"
     },
     {
       "id": "18103697",
@@ -8607,6 +9759,15 @@
       "dbaLink": "https://www.dba.dk/17297181"
     },
     {
+      "id": "17297074",
+      "title": "Charmør og Tyran",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/17297074/d2cc0de9-8f4a-441e-ba6d-52f37daeb86a",
+      "location": "Silkeborg",
+      "added": "19.12.2026",
+      "dbaLink": "https://www.dba.dk/17297074"
+    },
+    {
       "id": "17297029",
       "title": "40 uger inden",
       "price": 25,
@@ -8668,24 +9829,6 @@
       "location": "Silkeborg",
       "added": "23.8.2026",
       "dbaLink": "https://www.dba.dk/17110181"
-    },
-    {
-      "id": "17048258",
-      "title": "Danmarks smukkeste jernbane - Bryrup-banen 1899-1968",
-      "price": 250,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/17048258/bc93cca6-5861-4cc4-baf5-81a739f05698",
-      "location": "Silkeborg",
-      "added": "20.8.2026",
-      "dbaLink": "https://www.dba.dk/17048258"
-    },
-    {
-      "id": "17048187",
-      "title": "Urup - En herregård og dens ejere",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/17048187/7e1a4144-b8f1-4c8b-bacd-dbe83eb9d1d6",
-      "location": "Silkeborg",
-      "added": "20.8.2026",
-      "dbaLink": "https://www.dba.dk/17048187"
     },
     {
       "id": "17048135",
@@ -9037,15 +10180,6 @@
       "location": "Silkeborg",
       "added": "8.8.2026",
       "dbaLink": "https://www.dba.dk/16761080"
-    },
-    {
-      "id": "16757364",
-      "title": "Åbningspillet i skak (SIGNERET)",
-      "price": 225,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/16757364/72675cb8-2d18-4eb4-9b97-2fda47811cf5",
-      "location": "Silkeborg",
-      "added": "8.8.2026",
-      "dbaLink": "https://www.dba.dk/16757364"
     },
     {
       "id": "16757008",
@@ -9426,15 +10560,6 @@
       "dbaLink": "https://www.dba.dk/16581310"
     },
     {
-      "id": "16581188",
-      "title": "Krøniker fra Kong Erik af Pommerns Tid",
-      "price": 150,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/16581188/dfd70982-9b7b-42ff-8a14-9bb160434e81",
-      "location": "Silkeborg",
-      "added": "3.8.2026",
-      "dbaLink": "https://www.dba.dk/16581188"
-    },
-    {
       "id": "16581099",
       "title": "Der var engang",
       "price": 100,
@@ -9500,7 +10625,7 @@
     {
       "id": "16532286",
       "title": "H. C. Andersen Eventyr og Historier",
-      "price": 600,
+      "price": 500,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/16532286/d5b0d5f2-b911-4ca6-9f9b-c55a1a22cb5f",
       "location": "Silkeborg",
       "added": "1.8.2026",
@@ -9858,6 +10983,15 @@
       "dbaLink": "https://www.dba.dk/16268923"
     },
     {
+      "id": "16268800",
+      "title": "Keto - Optimer din fedtforbrænding og gå ned i vægt",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/16268800/4c61cd5d-4225-43a3-94f8-872bef3fb53e",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/16268800"
+    },
+    {
       "id": "16268716",
       "title": "Bibelske historier fortalt for børn",
       "price": 20,
@@ -10175,8 +11309,8 @@
     {
       "id": "16221596",
       "title": "Hestepersonligheder - Vejen til at forstå heste",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/16221596/b59edfe6-7d75-42a2-9f13-e414ef83942a",
+      "price": 60,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/16221596/c19a03e9-9aa0-4bfd-af1b-1131b1da4dd3",
       "location": "Silkeborg",
       "added": "23.7.2026",
       "dbaLink": "https://www.dba.dk/16221596"
@@ -10346,8 +11480,8 @@
     {
       "id": "16130000",
       "title": "Politikens Lær at spå",
-      "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/16130000/5a0111be-c665-4be0-84d1-debba58ffe62",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/16130000/f60e56e8-7c8d-4526-a4b7-52061ec97b69",
       "location": "Silkeborg",
       "added": "20.7.2026",
       "dbaLink": "https://www.dba.dk/16130000"
@@ -10450,15 +11584,6 @@
       "location": "Silkeborg",
       "added": "18.7.2026",
       "dbaLink": "https://www.dba.dk/16081029"
-    },
-    {
-      "id": "16080905",
-      "title": "Lær at spille guitar",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/16080905/fed2271c-f39b-4512-9a9d-f052e35e8a04",
-      "location": "Silkeborg",
-      "added": "20.7.2026",
-      "dbaLink": "https://www.dba.dk/16080905"
     },
     {
       "id": "16080904",
@@ -10580,7 +11705,7 @@
     {
       "id": "15988397",
       "title": "Evangelisk-christelig Psalmebog - til brug ved Kirke og Huus-Andagt",
-      "price": 750,
+      "price": 700,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/15988397/c71be5b8-002c-4245-b82f-097c02da9ebc",
       "location": "Silkeborg",
       "added": "15.7.2026",
@@ -10666,24 +11791,6 @@
       "location": "Silkeborg",
       "added": "15.7.2026",
       "dbaLink": "https://www.dba.dk/15987758"
-    },
-    {
-      "id": "15940347",
-      "title": "Asschenfeldt's Illustrerede Graffiti",
-      "price": 15,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15940347/37f97a6c-13ed-4df0-a355-254172fbbf89",
-      "location": "Silkeborg",
-      "added": "13.7.2026",
-      "dbaLink": "https://www.dba.dk/15940347"
-    },
-    {
-      "id": "15940073",
-      "title": "Else Alfelt",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15940073/e4fcec04-09b7-4612-8089-30680c8d2c70",
-      "location": "Silkeborg",
-      "added": "13.7.2026",
-      "dbaLink": "https://www.dba.dk/15940073"
     },
     {
       "id": "15940029",
@@ -10803,6 +11910,15 @@
       "dbaLink": "https://www.dba.dk/15847526"
     },
     {
+      "id": "15847476",
+      "title": "Sundhedshåndbogen - Sammensæt sin personlige helseplan",
+      "price": 25,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/15847476/b3978a16-a31e-4e05-9a63-f14ade2d056e",
+      "location": "Silkeborg",
+      "added": "25.11.2026",
+      "dbaLink": "https://www.dba.dk/15847476"
+    },
+    {
       "id": "15847412",
       "title": "Magiske Planter - Otte historier om planternes forunderlige verden",
       "price": 35,
@@ -10866,15 +11982,6 @@
       "dbaLink": "https://www.dba.dk/15846887"
     },
     {
-      "id": "15787875",
-      "title": "Den store cigarbog",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15787875/44a8e661-4a9a-469f-9d6f-bae948e50774",
-      "location": "Silkeborg",
-      "added": "8.7.2026",
-      "dbaLink": "https://www.dba.dk/15787875"
-    },
-    {
       "id": "15787769",
       "title": "Tropisk Asien - Natur og Dyreliv",
       "price": 20,
@@ -10893,24 +12000,6 @@
       "dbaLink": "https://www.dba.dk/15787665"
     },
     {
-      "id": "15787529",
-      "title": "Bogen om de franske vine",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15787529/4dbf448c-9b20-4e07-a426-f25b4a7f83c1",
-      "location": "Silkeborg",
-      "added": "8.7.2026",
-      "dbaLink": "https://www.dba.dk/15787529"
-    },
-    {
-      "id": "15787365",
-      "title": "Verdens bedste cigarer - kunsten af vælge og ryge en cigar",
-      "price": 15,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15787365/fec066c7-b6c0-405a-865e-130d14c20b6d",
-      "location": "Silkeborg",
-      "added": "8.7.2026",
-      "dbaLink": "https://www.dba.dk/15787365"
-    },
-    {
       "id": "15779979",
       "title": "Bogen om krydderurter",
       "price": 15,
@@ -10918,15 +12007,6 @@
       "location": "Silkeborg",
       "added": "8.7.2026",
       "dbaLink": "https://www.dba.dk/15779979"
-    },
-    {
-      "id": "15779613",
-      "title": "Bilhåndbogen - KOMPLET bind 1-41",
-      "price": 299,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15779613/007bb1eb-6af3-4b2a-a1cc-8efb648848b8",
-      "location": "Silkeborg",
-      "added": "8.7.2026",
-      "dbaLink": "https://www.dba.dk/15779613"
     },
     {
       "id": "15746809",
@@ -10963,6 +12043,15 @@
       "location": "Silkeborg",
       "added": "7.7.2026",
       "dbaLink": "https://www.dba.dk/15746377"
+    },
+    {
+      "id": "15745375",
+      "title": "Lev i Livet",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/15745375/74170408-0c28-49d0-8eb7-45af206cc911",
+      "location": "Silkeborg",
+      "added": "8.11.2025",
+      "dbaLink": "https://www.dba.dk/15745375"
     },
     {
       "id": "15744781",
@@ -11415,6 +12504,15 @@
       "dbaLink": "https://www.dba.dk/15415162"
     },
     {
+      "id": "15415088",
+      "title": "Pil i det fri",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/15415088/875fd157-d13f-45d3-8840-0babc8eefb6d",
+      "location": "Silkeborg",
+      "added": "13.12.2026",
+      "dbaLink": "https://www.dba.dk/15415088"
+    },
+    {
       "id": "15415010",
       "title": "Små ting i pil",
       "price": 25,
@@ -11496,15 +12594,6 @@
       "dbaLink": "https://www.dba.dk/15355295"
     },
     {
-      "id": "15343664",
-      "title": "Elverhöj - Dram i fem akter",
-      "price": 65,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15343664/107cf5e0-08c9-41de-afd6-f93e3655b492",
-      "location": "Silkeborg",
-      "added": "23.8.2026",
-      "dbaLink": "https://www.dba.dk/15343664"
-    },
-    {
       "id": "15272815",
       "title": "An African Experience",
       "price": 50,
@@ -11512,15 +12601,6 @@
       "location": "Silkeborg",
       "added": "23.8.2026",
       "dbaLink": "https://www.dba.dk/15272815"
-    },
-    {
-      "id": "15272784",
-      "title": "Abernes fascinerende verden",
-      "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15272784/9ef9b16a-eae3-42e6-ae47-6b433f8d2416",
-      "location": "Silkeborg",
-      "added": "23.8.2026",
-      "dbaLink": "https://www.dba.dk/15272784"
     },
     {
       "id": "15272651",
@@ -11733,7 +12813,7 @@
       "id": "15146477",
       "title": "Livets Karma - Hvordan du kan påvirke og ændre din karma",
       "price": 10,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/15146477/20b74912-ba6d-412b-bfcc-deb85158b019",
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/15146477/f5d7bd8c-ae62-4842-a30a-6ea7f415e341",
       "location": "Silkeborg",
       "added": "18.8.2026",
       "dbaLink": "https://www.dba.dk/15146477"
@@ -11946,18 +13026,9 @@
       "dbaLink": "https://www.dba.dk/14973791"
     },
     {
-      "id": "14973551",
-      "title": "Hjemmebagt - Korn, mel og bagværk fra Skærtoft Mølle",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14973551/cf7d3149-5320-43a0-836d-8dc3e99bba39",
-      "location": "Silkeborg",
-      "added": "12.8.2026",
-      "dbaLink": "https://www.dba.dk/14973551"
-    },
-    {
       "id": "14911996",
       "title": "Opdagelsen af Nordvestpassagen ved Robert Mac-Clure",
-      "price": 500,
+      "price": 450,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/14911996/9c5babb3-e091-41ad-b6a5-138b800d3768",
       "location": "Silkeborg",
       "added": "10.8.2026",
@@ -12250,15 +13321,6 @@
       "location": "Silkeborg",
       "added": "2.8.2026",
       "dbaLink": "https://www.dba.dk/14663648"
-    },
-    {
-      "id": "14663492",
-      "title": "I odderens fodspor",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14663492/ad0eb49a-1e3d-4b01-ae82-78ed44892ea4",
-      "location": "Silkeborg",
-      "added": "2.8.2026",
-      "dbaLink": "https://www.dba.dk/14663492"
     },
     {
       "id": "14637956",
@@ -12651,7 +13713,7 @@
       "id": "14385699",
       "title": "Go' Hund! - Dressur- og træningsvejledning for hundeejere",
       "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14385699/056c2306-2a7f-4d0c-a357-632a4f7413d6",
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/14385699/e0825db6-6d81-4e84-be39-92f5b5a8a388",
       "location": "Silkeborg",
       "added": "24.7.2026",
       "dbaLink": "https://www.dba.dk/14385699"
@@ -12684,15 +13746,6 @@
       "dbaLink": "https://www.dba.dk/14337405"
     },
     {
-      "id": "14337336",
-      "title": "Dine tidligere liv om reinkarnation og udvikling",
-      "price": 50,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14337336/58628376-8066-4dd6-a745-cc1fb3862cd8",
-      "location": "Silkeborg",
-      "added": "23.7.2026",
-      "dbaLink": "https://www.dba.dk/14337336"
-    },
-    {
       "id": "14337128",
       "title": "Politikens Jagtbog",
       "price": 30,
@@ -12709,6 +13762,15 @@
       "location": "Silkeborg",
       "added": "23.7.2026",
       "dbaLink": "https://www.dba.dk/14337072"
+    },
+    {
+      "id": "14336875",
+      "title": "Succes med Keto Kuren",
+      "price": 40,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/14336875/a89f4d42-a6bc-4784-a5e2-fe9f0bc0578a",
+      "location": "Silkeborg",
+      "added": "16.11.2026",
+      "dbaLink": "https://www.dba.dk/14336875"
     },
     {
       "id": "14336768",
@@ -12745,24 +13807,6 @@
       "location": "Silkeborg",
       "added": "20.7.2026",
       "dbaLink": "https://www.dba.dk/14255427"
-    },
-    {
-      "id": "14254993",
-      "title": "Lysets Utålmodighed",
-      "price": 222,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14254993/bf17ab8d-df6d-4586-a254-84e63c1d5629",
-      "location": "Silkeborg",
-      "added": "20.7.2026",
-      "dbaLink": "https://www.dba.dk/14254993"
-    },
-    {
-      "id": "14254888",
-      "title": "The Go Giver - En inspirende fortælling om at få, når man giver",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14254888/69f64dcb-2fa6-404a-a64b-8b0b16fa8b77",
-      "location": "Silkeborg",
-      "added": "20.7.2026",
-      "dbaLink": "https://www.dba.dk/14254888"
     },
     {
       "id": "14254605",
@@ -12900,15 +13944,6 @@
       "dbaLink": "https://www.dba.dk/14215372"
     },
     {
-      "id": "14215269",
-      "title": "Learning Teaching - The Essential Guide to English Language Teaching",
-      "price": 175,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14215269/9a1c7332-fb75-4945-ac6a-d86146b30234",
-      "location": "Silkeborg",
-      "added": "19.7.2026",
-      "dbaLink": "https://www.dba.dk/14215269"
-    },
-    {
       "id": "14215148",
       "title": "Data Structures & Algorithms in Java - International Student Version",
       "price": 25,
@@ -12921,19 +13956,10 @@
       "id": "14213224",
       "title": "Politikens naturbøger",
       "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14213224/5f70d9ce-14f5-45a4-a568-0b8698132986",
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/14213224/d582e0a9-a8a1-410b-a289-39c099c0a33e",
       "location": "Silkeborg",
       "added": "19.7.2026",
       "dbaLink": "https://www.dba.dk/14213224"
-    },
-    {
-      "id": "14212583",
-      "title": "Den første jul - 23 engelske Carols hensigter af Johannes Johansen",
-      "price": 175,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14212583/5b53afb0-365b-44f1-9cb7-4e881da18650",
-      "location": "Silkeborg",
-      "added": "19.7.2026",
-      "dbaLink": "https://www.dba.dk/14212583"
     },
     {
       "id": "14212433",
@@ -13044,15 +14070,6 @@
       "dbaLink": "https://www.dba.dk/14148309"
     },
     {
-      "id": "14148245",
-      "title": "Sportfiskeriets Verden",
-      "price": 88,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14148245/ca454602-366c-476e-a46c-a1bd7663c301",
-      "location": "Silkeborg",
-      "added": "16.7.2026",
-      "dbaLink": "https://www.dba.dk/14148245"
-    },
-    {
       "id": "14147886",
       "title": "Mærkedage - Årets højtider i kager",
       "price": 20,
@@ -13096,15 +14113,6 @@
       "location": "Silkeborg",
       "added": "16.7.2026",
       "dbaLink": "https://www.dba.dk/14147117"
-    },
-    {
-      "id": "14142636",
-      "title": "Praktisk filosofi med børn",
-      "price": 125,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/14142636/50471b4b-bf77-46b7-be30-7db4d268d90f",
-      "location": "Silkeborg",
-      "added": "16.7.2026",
-      "dbaLink": "https://www.dba.dk/14142636"
     },
     {
       "id": "14142575",
@@ -13442,7 +14450,7 @@
     {
       "id": "13880207",
       "title": "Icons - Third Impression 1962",
-      "price": 450,
+      "price": 400,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/13880207/6a556896-b471-4b65-a1cd-5ca21e58ae80",
       "location": "Silkeborg",
       "added": "8.7.2026",
@@ -13541,7 +14549,7 @@
     {
       "id": "13819992",
       "title": "Olivetti M40 skrivemaskine fra ca. 1931 med dansk tastatur",
-      "price": 1000,
+      "price": 800,
       "image": "https://images.dbastatic.dk/dynamic/480w/item/13819992/b425244d-7940-409f-bce9-cdfa95e96a27",
       "location": "Silkeborg",
       "added": "5.7.2026",
@@ -13584,15 +14592,6 @@
       "dbaLink": "https://www.dba.dk/13752646"
     },
     {
-      "id": "13752565",
-      "title": "Wild Africa",
-      "price": 75,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/13752565/23ab8a19-90dd-4076-add4-0fd5071b7f94",
-      "location": "Silkeborg",
-      "added": "5.7.2026",
-      "dbaLink": "https://www.dba.dk/13752565"
-    },
-    {
       "id": "13743493",
       "title": "Original HP 124A - ny og uåbnet",
       "price": 100,
@@ -13609,24 +14608,6 @@
       "location": "Silkeborg",
       "added": "5.7.2026",
       "dbaLink": "https://www.dba.dk/13740085"
-    },
-    {
-      "id": "13732760",
-      "title": "SOS fra Bretzelburg",
-      "price": 75,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/13732760/04a4c03f-431f-445b-af12-6a360eec4ba1",
-      "location": "Silkeborg",
-      "added": "2.7.2026",
-      "dbaLink": "https://www.dba.dk/13732760"
-    },
-    {
-      "id": "13725649",
-      "title": "Kroppens sprog og signaler",
-      "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/13725649/7fb35389-9417-44fd-9d59-5b57d1ee4c22",
-      "location": "Silkeborg",
-      "added": "2.7.2026",
-      "dbaLink": "https://www.dba.dk/13725649"
     },
     {
       "id": "13725595",
@@ -14421,15 +15402,6 @@
       "dbaLink": "https://www.dba.dk/9963672"
     },
     {
-      "id": "9963634",
-      "title": "Den Store Spillebog",
-      "price": 10,
-      "image": "https://images.dbastatic.dk/dynamic/480w/7d/7d890dcd-e230-4bb0-baa9-61dd9721f32a",
-      "location": "Silkeborg",
-      "added": "13.7.2026",
-      "dbaLink": "https://www.dba.dk/9963634"
-    },
-    {
       "id": "9954653",
       "title": "Flotte Festkager",
       "price": 20,
@@ -14464,15 +15436,6 @@
       "location": "Silkeborg",
       "added": "2.7.2026",
       "dbaLink": "https://www.dba.dk/9695118"
-    },
-    {
-      "id": "9679563",
-      "title": "Verdens bedste cigarer",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/23/23d31d88-db7a-4885-a698-22c2ee1a9e37",
-      "location": "Silkeborg",
-      "added": "21.7.2026",
-      "dbaLink": "https://www.dba.dk/9679563"
     },
     {
       "id": "9459847",
@@ -14790,15 +15753,6 @@
       "dbaLink": "https://www.dba.dk/8650641"
     },
     {
-      "id": "8650551",
-      "title": "Indre ro i en travl hverdag",
-      "price": 15,
-      "image": "https://images.dbastatic.dk/dynamic/480w/d0/d0937262-3c84-4ad6-b89f-bdc1a3f8cbe7",
-      "location": "Silkeborg",
-      "added": "26.7.2026",
-      "dbaLink": "https://www.dba.dk/8650551"
-    },
-    {
       "id": "8375269",
       "title": "De 20 mest betydningsfulde personer i Danmark",
       "price": 10,
@@ -14824,15 +15778,6 @@
       "location": "Silkeborg",
       "added": "16.7.2026",
       "dbaLink": "https://www.dba.dk/8375199"
-    },
-    {
-      "id": "8375129",
-      "title": "HP 17bII+ Financial Calculator",
-      "price": 100,
-      "image": "https://images.dbastatic.dk/dynamic/480w/5f/5fe75308-b336-4b54-a767-154dd460bbbd",
-      "location": "Silkeborg",
-      "added": "16.7.2026",
-      "dbaLink": "https://www.dba.dk/8375129"
     },
     {
       "id": "8338580",
@@ -15006,15 +15951,6 @@
       "dbaLink": "https://www.dba.dk/8215836"
     },
     {
-      "id": "8215638",
-      "title": "Verdens Dyr - 5 Bind",
-      "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/30/30e39926-141e-4520-b990-eb533e78583e",
-      "location": "Silkeborg",
-      "added": "10.7.2026",
-      "dbaLink": "https://www.dba.dk/8215638"
-    },
-    {
       "id": "8181454",
       "title": "Hændelser ved Hulsig",
       "price": 85,
@@ -15132,19 +16068,10 @@
       "dbaLink": "https://www.dba.dk/8172392"
     },
     {
-      "id": "8172349",
-      "title": "Følelsernes Intelligens",
-      "price": 30,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/8172349/dd423238-ddb1-402e-b7a4-4b6d3ee94473",
-      "location": "Silkeborg",
-      "added": "18.7.2026",
-      "dbaLink": "https://www.dba.dk/8172349"
-    },
-    {
       "id": "8172103",
       "title": "Emmanuels Bog - Vejledning til et godt liv i universet",
       "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/c9/c9badff9-e675-44be-a207-87589c003fcc",
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/8172103/afb9cf4d-a695-4f9d-a9ca-856e51864d5f",
       "location": "Silkeborg",
       "added": "10.7.2026",
       "dbaLink": "https://www.dba.dk/8172103"
@@ -15198,7 +16125,7 @@
       "id": "8168235",
       "title": "Mal med tradition",
       "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/76/76a17009-c6b4-421b-a7ea-05c800ede1b0",
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/8168235/a746b724-77d9-4461-a53b-44186399dc9d",
       "location": "Silkeborg",
       "added": "10.7.2026",
       "dbaLink": "https://www.dba.dk/8168235"
@@ -15292,6 +16219,15 @@
       "location": "Silkeborg",
       "added": "10.7.2026",
       "dbaLink": "https://www.dba.dk/8143272"
+    },
+    {
+      "id": "8143227",
+      "title": "50 projekter til din have",
+      "price": 30,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/8143227/1578b5d8-4278-4b0d-af57-bc25064dce87",
+      "location": "Silkeborg",
+      "added": "15.7.2026",
+      "dbaLink": "https://www.dba.dk/8143227"
     },
     {
       "id": "8143002",
@@ -15499,15 +16435,6 @@
       "location": "Silkeborg",
       "added": "26.8.2026",
       "dbaLink": "https://www.dba.dk/7766793"
-    },
-    {
-      "id": "7766438",
-      "title": "Psykologi i omrids paa grundlag af erfaring",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/cd/cd892aa4-b0fe-45a3-9fda-c77553206b35",
-      "location": "Silkeborg",
-      "added": "26.8.2026",
-      "dbaLink": "https://www.dba.dk/7766438"
     },
     {
       "id": "7766326",
@@ -15751,15 +16678,6 @@
       "location": "Silkeborg",
       "added": "3.8.2026",
       "dbaLink": "https://www.dba.dk/5768614"
-    },
-    {
-      "id": "5696895",
-      "title": "Intim adfærd - om kroppenes sprog",
-      "price": 10,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2025/1/vertical-0/04/5/569/689/5_473b4b9f-bf0a-4c63-94dd-49fd2f3201c5.jpg",
-      "location": "Silkeborg",
-      "added": "3.8.2026",
-      "dbaLink": "https://www.dba.dk/5696895"
     },
     {
       "id": "5696512",
@@ -16113,15 +17031,6 @@
       "dbaLink": "https://www.dba.dk/4638620"
     },
     {
-      "id": "4607993",
-      "title": "Branded Interactions",
-      "price": 200,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/12/vertical-0/07/3/460/799/3_0937c842-1946-4daa-9289-40a80087342f.jpg",
-      "location": "Silkeborg",
-      "added": "3.8.2026",
-      "dbaLink": "https://www.dba.dk/4607993"
-    },
-    {
       "id": "4607604",
       "title": "Det grønne køkken",
       "price": 10,
@@ -16329,6 +17238,15 @@
       "dbaLink": "https://www.dba.dk/3477136"
     },
     {
+      "id": "3471731",
+      "title": "Før & Nu - Silkeborg gennem 175 år",
+      "price": 125,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/3471731/df6ea6cf-b1d3-446c-bfc7-6225a3723cf5",
+      "location": "Silkeborg",
+      "added": "26.8.2026",
+      "dbaLink": "https://www.dba.dk/3471731"
+    },
+    {
       "id": "3471605",
       "title": "Ny filt med filtenålen",
       "price": 75,
@@ -16435,15 +17353,6 @@
       "location": "Silkeborg",
       "added": "7.8.2026",
       "dbaLink": "https://www.dba.dk/3254633"
-    },
-    {
-      "id": "3235843",
-      "title": "Havespor",
-      "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/3/323/584/3_ee914f09-1287-43e7-9c61-01d698387e3e.jpg",
-      "location": "Silkeborg",
-      "added": "7.8.2026",
-      "dbaLink": "https://www.dba.dk/3235843"
     },
     {
       "id": "3195464",
@@ -16590,15 +17499,6 @@
       "dbaLink": "https://www.dba.dk/3001857"
     },
     {
-      "id": "2997828",
-      "title": "Prinsesse Nathalie - Mit liv med heste",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/8/299/782/8_b201daa9-1898-4955-95e6-f65a12608517.jpg",
-      "location": "Silkeborg",
-      "added": "14.8.2026",
-      "dbaLink": "https://www.dba.dk/2997828"
-    },
-    {
       "id": "2982672",
       "title": "Nodehæfte, Musikbogen 1",
       "price": 35,
@@ -16651,15 +17551,6 @@
       "location": "Silkeborg",
       "added": "7.8.2026",
       "dbaLink": "https://www.dba.dk/2975541"
-    },
-    {
-      "id": "2974053",
-      "title": "Den Kongelige Livgarde 325 år - Perioden 1958-1983",
-      "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/3/297/405/3_d37282c7-eab0-47e6-bdae-6b6b63143fe3.jpg",
-      "location": "Silkeborg",
-      "added": "14.8.2026",
-      "dbaLink": "https://www.dba.dk/2974053"
     },
     {
       "id": "2969090",
@@ -16842,15 +17733,6 @@
       "dbaLink": "https://www.dba.dk/2920837"
     },
     {
-      "id": "2920079",
-      "title": "Nodehæfte, Det er så yndigt at følges ad",
-      "price": 35,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/9/292/007/9_ece18788-4a0b-4a0a-b00c-b5c032ba8576.jpg",
-      "location": "Silkeborg",
-      "added": "7.8.2026",
-      "dbaLink": "https://www.dba.dk/2920079"
-    },
-    {
       "id": "2919279",
       "title": "Tango Jalousie",
       "price": 40,
@@ -16872,7 +17754,7 @@
       "id": "2915795",
       "title": "Østens Urter - I danske haver og køkkener",
       "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/5/291/579/5_60ef57d5-2688-4f61-8d36-12d122610d69.jpg",
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/2915795/d34461e3-2a45-476f-8ef8-7cd01319cd41",
       "location": "Silkeborg",
       "added": "7.8.2026",
       "dbaLink": "https://www.dba.dk/2915795"
@@ -16912,15 +17794,6 @@
       "location": "Silkeborg",
       "added": "7.8.2026",
       "dbaLink": "https://www.dba.dk/2906509"
-    },
-    {
-      "id": "2905669",
-      "title": "Da skibene førte sejl",
-      "price": 10,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/9/290/566/9_09241f86-250e-43ef-b284-fd1b33008dac.jpg",
-      "location": "Silkeborg",
-      "added": "3.8.2026",
-      "dbaLink": "https://www.dba.dk/2905669"
     },
     {
       "id": "2866633",
@@ -17065,15 +17938,6 @@
       "location": "Silkeborg",
       "added": "13.8.2026",
       "dbaLink": "https://www.dba.dk/2732496"
-    },
-    {
-      "id": "2732306",
-      "title": "Jeg broderer selv",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/2732306/e9c404f9-0515-4f72-a562-4f2243202b2e",
-      "location": "Silkeborg",
-      "added": "27.9.2026",
-      "dbaLink": "https://www.dba.dk/2732306"
     },
     {
       "id": "2720857",
@@ -17317,6 +18181,15 @@
       "location": "Silkeborg",
       "added": "15.8.2026",
       "dbaLink": "https://www.dba.dk/2612907"
+    },
+    {
+      "id": "2611623",
+      "title": "Put & Take ... spinne- mede- og fluefiskeri efter regnbueørred",
+      "price": 50,
+      "image": "https://images.dbastatic.dk/dynamic/480w/item/2611623/e42ea019-0eab-43a7-8eef-1377d7c69356",
+      "location": "Silkeborg",
+      "added": "15.11.2026",
+      "dbaLink": "https://www.dba.dk/2611623"
     },
     {
       "id": "2609167",
@@ -17832,15 +18705,6 @@
       "dbaLink": "https://www.dba.dk/2475276"
     },
     {
-      "id": "2466528",
-      "title": "Den Klassiske Musiks Former - Kontrast og Variation",
-      "price": 40,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/8/246/652/8_530d3e8d-6544-4267-930b-d683467470ff.jpg",
-      "location": "Silkeborg",
-      "added": "7.8.2026",
-      "dbaLink": "https://www.dba.dk/2466528"
-    },
-    {
       "id": "2464982",
       "title": "Håndbogen for hundeejere",
       "price": 40,
@@ -17911,15 +18775,6 @@
       "location": "Silkeborg",
       "added": "13.8.2026",
       "dbaLink": "https://www.dba.dk/2453675"
-    },
-    {
-      "id": "2450300",
-      "title": "Familiehunden",
-      "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/item/2450300/c1647851-4e83-4b20-82c1-acd233f1c210",
-      "location": "Silkeborg",
-      "added": "15.8.2026",
-      "dbaLink": "https://www.dba.dk/2450300"
     },
     {
       "id": "2445595",
@@ -18127,15 +18982,6 @@
       "location": "Silkeborg",
       "added": "13.8.2026",
       "dbaLink": "https://www.dba.dk/2404439"
-    },
-    {
-      "id": "2402794",
-      "title": "Den Store Guide til Alverdens Dyr",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/4/240/279/4_550ce151-a17d-4d3f-bcc0-8373fe7c225e.jpg",
-      "location": "Silkeborg",
-      "added": "15.8.2026",
-      "dbaLink": "https://www.dba.dk/2402794"
     },
     {
       "id": "2402434",
@@ -18544,7 +19390,7 @@
     },
     {
       "id": "2350248",
-      "title": "Den Gamle By 1996, 1998, 2004-2023 & 2025",
+      "title": "Den Gamle By 1996, 1998, 2004-2025",
       "price": 30,
       "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/28/8/235/024/8_33a9ae82-899f-4df6-9ab9-d3b0bd9bf309.jpg",
       "location": "Silkeborg",
@@ -18993,24 +19839,6 @@
       "dbaLink": "https://www.dba.dk/2264008"
     },
     {
-      "id": "2263619",
-      "title": "Udvalgte Fortællinger",
-      "price": 10,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/27/9/226/361/9_0ccf363a-a127-42d9-9ae0-f78a125fff11.jpg",
-      "location": "Silkeborg",
-      "added": "13.8.2026",
-      "dbaLink": "https://www.dba.dk/2263619"
-    },
-    {
-      "id": "2262736",
-      "title": "Wildlife Photographer of the Year - Portfolio 23",
-      "price": 25,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/27/6/226/273/6_c2403ce7-eb6b-47fa-9360-3065d9264844.jpg",
-      "location": "Silkeborg",
-      "added": "3.8.2026",
-      "dbaLink": "https://www.dba.dk/2262736"
-    },
-    {
       "id": "2258451",
       "title": "Vildt- og fiskekogebogen",
       "price": 10,
@@ -19045,15 +19873,6 @@
       "location": "Silkeborg",
       "added": "3.8.2026",
       "dbaLink": "https://www.dba.dk/2256545"
-    },
-    {
-      "id": "2255266",
-      "title": "Dressur - Fra unghest til Grand Prix",
-      "price": 30,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/27/6/225/526/6_f343eaf6-7e00-4566-940f-4eef59356e12.jpg",
-      "location": "Silkeborg",
-      "added": "3.8.2026",
-      "dbaLink": "https://www.dba.dk/2255266"
     },
     {
       "id": "2247717",
@@ -19324,15 +20143,6 @@
       "location": "Silkeborg",
       "added": "26.8.2026",
       "dbaLink": "https://www.dba.dk/1404747"
-    },
-    {
-      "id": "1373318",
-      "title": "Veje og Stier",
-      "price": 10,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/25/8/137/331/8_78739f3c-5ba2-4c87-a9e0-237a2369a86b.jpg",
-      "location": "Silkeborg",
-      "added": "23.8.2026",
-      "dbaLink": "https://www.dba.dk/1373318"
     },
     {
       "id": "1326714",
@@ -19974,15 +20784,6 @@
       "dbaLink": "https://www.dba.dk/258369"
     },
     {
-      "id": "257903",
-      "title": "Harry Potter and the Deathly Hallows",
-      "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/19/3/257/903_07b7c093-ca84-44f6-a6a5-1aa149ae8b9d.jpg",
-      "location": "Silkeborg",
-      "added": "23.8.2026",
-      "dbaLink": "https://www.dba.dk/257903"
-    },
-    {
       "id": "257127",
       "title": "Alt om eksotiske frugt og grøntsager",
       "price": 30,
@@ -20017,15 +20818,6 @@
       "location": "Silkeborg",
       "added": "23.8.2026",
       "dbaLink": "https://www.dba.dk/256041"
-    },
-    {
-      "id": "255912",
-      "title": "Gave-bogen",
-      "price": 20,
-      "image": "https://images.dbastatic.dk/dynamic/480w/2024/11/vertical-0/19/2/255/912_f614df40-53cc-4f75-b70c-23a6c840726b.jpg",
-      "location": "Silkeborg",
-      "added": "23.8.2026",
-      "dbaLink": "https://www.dba.dk/255912"
     },
     {
       "id": "255751",
